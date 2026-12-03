@@ -15,13 +15,24 @@
 1|05_MayWilde_Bonus.ttf|May Wilde Bonus
 1|1-ARAB1B.SHX
 1|1.SHX
+3|10.SHX
+3|11.SHX
 1|11_deNovembre.ttf|de Novembre
+3|12.SHX
 1|12_DecemberSparks.ttf|December Sparks
+3|12hztxt.shx
+3|13.SHX
+3|14.SHX
+3|15.SHX
+3|16.SHX
+3|1AVO.SHX
+3|1KARCH3.SHX
 1|1MISR-SL.SHX
 1|1ND.SHX
 1|1vni.shx
 1|2.SHX
 1|2.ttf|pulse sans virgin
+3|3.SHX
 1|3C25.TTF|3C25 Sample Font
 1|3C30.TTF|3C30 Sample Font
 1|3CBRUS1.SHX
@@ -54,6 +65,7 @@
 1|3CTIR18.SHX
 1|3CTXT.SHX
 1|3t-unicode.shx
+3|4.SHX
 1|4th february - Laqonic 4F Unicase Black Italic.ttf|Laqonic 4F Unicase Black
 1|4th february - Laqonic 4F Unicase Black.ttf|Laqonic 4F Unicase Black
 1|4th february - Laqonic 4F Unicase Bold Italic.ttf|Laqonic 4F Unicase
@@ -73,9 +85,12 @@
 1|59250__.TTF|Rage Italic LET
 1|5cent.TTF|5 cent
 1|5th Avenue.ttf
+3|6.SHX
+3|7.SHX
 1|7thInningStretch-Fill.ttf|7th Inning Stretch Fill
 1|7thInningStretch-Script.ttf|7th Inning Stretch Script
 1|7thInningStretch-Shadow.ttf|7th Inning Stretch Shadow
+3|9.SHX
 1|9CORODED.TTF|Corrodated J
 1|9DOLENZO.TTF|Dolenzo J
 1|9ELIOTLD.TTF|Elliottland J
@@ -91,8 +106,11 @@
 1|9SYSTEMA.TTF|Systematic J
 1|9THYSSEI.TTF|Thyssen J
 1|9THYSSEN.TTF|Thyssen J
+3|@augjpvt.shx
 1|@extfont2.shx
 1|__phatADVENT2.ttf|ADVENT
+3|_HZTXT.SHX
+3|_宋体hztxt.shx
 1|A loving light.ttf
 1|A-ALLBN.SHX
 1|A-NASHKA.SHX
@@ -122,6 +140,8 @@
 1|ABJAD1.SHX
 1|Aboki Dreadlock Jam Suya.ttf|AbokiDreadlockJamSuya
 1|AC.SHX
+3|Acad.shx
+3|Acad3.shx
 1|ACADEMB.SHX
 1|ACADEMI.SHX
 1|Academy Bold Cyrillic.shx
@@ -131,6 +151,13 @@
 1|AcadEref.shx
 1|AcadEref.ttf
 1|acadtopo.shx
+3|ACADTXT.SHX
+3|ACaslonPro-Bold.otf|Adobe Caslon Pro Bold
+3|ACaslonPro-BoldItalic.otf|Adobe Caslon Pro Bold
+3|ACaslonPro-Italic.otf|Adobe Caslon Pro
+3|ACaslonPro-Regular.otf|Adobe Caslon Pro
+3|ACaslonPro-Semibold.otf|Adobe Caslon Pro
+3|ACaslonPro-SemiboldItalic.otf|Adobe Caslon Pro
 1|Achafont.ttf|A Charming Font
 1|Achille II Cyr FY Black Italic.ttf|AchilleIICyrFY-BlackItalic
 1|Achille II Cyr FY Black.ttf|AchilleIICyrFY-Black
@@ -149,6 +176,7 @@
 1|ADAM_H.TTF|AdamsHand
 1|Adana script Deco.ttf
 1|Adana script.ttf
+3|Addwg.shx
 1|Adefebia Left Swashes.ttf
 1|Adefebia Right Swashes.ttf
 1|Adefebia Wedding Font.ttf|Adefebia
@@ -178,6 +206,10 @@
 1|Afinity.ttf
 1|Afisha.ttf
 1|AGAalenBold Roman.shx
+3|AGaramondPro-Bold.otf|Adobe Garamond Pro Bold
+3|AGaramondPro-BoldItalic.otf|Adobe Garamond Pro Bold
+3|AGaramondPro-Italic.otf|Adobe Garamond Pro
+3|AGaramondPro-Regular.otf|Adobe Garamond Pro
 1|AGBengaly-Bold.shx
 1|AGBengaly-Roman.shx
 1|AGCrown-Oblique.shx
@@ -421,6 +453,7 @@
 1|AmplitudeWide-Medium.ttf
 1|AmplitudeWide-Regular.ttf
 1|AmplitudeWide-Ultra.ttf
+3|Ams_dx1.shx
 1|AMSLAN.TTF|Sign Language
 1|Amsterdam Deco One.ttf
 1|Amsterdam Deco Two.ttf
@@ -551,6 +584,7 @@
 1|aparajb.ttf|Aparajita
 1|aparajbi.ttf|Aparajita
 1|aparaji.ttf|Aparajita
+3|Apobold.shx
 1|Apollonia Modern.ttf
 1|Apologie.ttf
 1|Apple Cider Daydreams.ttf
@@ -627,6 +661,7 @@
 1|ARCH-SST.SHX
 2|ARCH.SHX
 1|ARCH1.SHX
+3|Arch3.shx
 1|ARCHB.SHX
 1|ARCHD.SHX
 1|Archemy.ttf
@@ -684,6 +719,7 @@
 1|ARHAND2.SHX
 1|arial.shx
 1|arial.ttf
+3|Arial_regular.ttf|Arial
 1|arialbd.ttf|Arial
 1|ARIALBH.TTF
 1|arialbi.ttf|Arial
@@ -760,6 +796,38 @@
 1|Armida Deco.ttf
 1|Arnold BocklinC Initial One.ttf
 1|Arnold BocklinC.ttf
+3|ArnoPro-Bold.otf|Arno Pro
+3|ArnoPro-BoldCaption.otf|Arno Pro Caption
+3|ArnoPro-BoldDisplay.otf|Arno Pro Display
+3|ArnoPro-BoldItalic.otf|Arno Pro
+3|ArnoPro-BoldItalicCaption.otf|Arno Pro Caption
+3|ArnoPro-BoldItalicDisplay.otf|Arno Pro Display
+3|ArnoPro-BoldItalicSmText.otf|Arno Pro SmText
+3|ArnoPro-BoldItalicSubhead.otf|Arno Pro Subhead
+3|ArnoPro-BoldSmText.otf|Arno Pro SmText
+3|ArnoPro-BoldSubhead.otf|Arno Pro Subhead
+3|ArnoPro-Caption.otf|Arno Pro Caption
+3|ArnoPro-Display.otf|Arno Pro Display
+3|ArnoPro-Italic.otf|Arno Pro
+3|ArnoPro-ItalicCaption.otf|Arno Pro Caption
+3|ArnoPro-ItalicDisplay.otf|Arno Pro Display
+3|ArnoPro-ItalicSmText.otf|Arno Pro SmText
+3|ArnoPro-ItalicSubhead.otf|Arno Pro Subhead
+3|ArnoPro-LightDisplay.otf|Arno Pro Light Display
+3|ArnoPro-LightItalicDisplay.otf|Arno Pro Light Display
+3|ArnoPro-Regular.otf|Arno Pro
+3|ArnoPro-Smbd.otf|Arno Pro Smbd
+3|ArnoPro-SmbdCaption.otf|Arno Pro Smbd Caption
+3|ArnoPro-SmbdDisplay.otf|Arno Pro Smbd Display
+3|ArnoPro-SmbdItalic.otf|Arno Pro Smbd
+3|ArnoPro-SmbdItalicCaption.otf|Arno Pro Smbd Caption
+3|ArnoPro-SmbdItalicDisplay.otf|Arno Pro Smbd Display
+3|ArnoPro-SmbdItalicSmText.otf|Arno Pro Smbd SmText
+3|ArnoPro-SmbdItalicSubhead.otf|Arno Pro Smbd Subhead
+3|ArnoPro-SmbdSmText.otf|Arno Pro Smbd SmText
+3|ArnoPro-SmbdSubhead.otf|Arno Pro Smbd Subhead
+3|ArnoPro-SmText.otf|Arno Pro SmText
+3|ArnoPro-Subhead.otf|Arno Pro Subhead
 1|ARR-B.SHX
 1|ARR-BO.SHX
 1|ARR-BT.SHX
@@ -792,6 +860,10 @@
 1|ArticaPro-Light.ttf
 1|ArticaPro-Medium.ttf
 1|ArticaPro.ttf
+3|Artifakt Element Bold Italic.ttf|Artifakt Element
+3|Artifakt Element Bold.ttf|Artifakt Element
+3|Artifakt Element Italic.ttf|Artifakt Element
+3|Artifakt Element Regular.ttf|Artifakt Element
 1|Artist-Nouveau.ttf
 1|ARTIST.SHX
 1|Artnoova-Bold.ttf|Artnoova
@@ -950,10 +1022,15 @@
 1|AttractiveSemiCond-UltraLight.ttf|AttractiveSemiCond UltraLight
 1|AttractiveSemiCond-UltraLightItalic.ttf|AttractiveSemiCond UltraLight
 1|AU1.SHX
+3|AU100S00.SHX
 1|AU101S01.SHX
 1|AU112S00.SHX
 1|AuchentallerC.ttf
 1|augie.ttf
+3|augjpext.shx
+3|augjphlf.shx
+3|augjpslm.shx
+3|augjpspc.shx
 1|Augsberg Modern.ttf
 1|August 20.ttf
 1|August.ttf
@@ -982,6 +1059,10 @@
 1|avantgd.ttf|AvantGarde-Demi
 1|Avanturin.ttf
 1|Avenida Deco.ttf
+3|Avenir-Bold.ttf|Avenir Next
+3|Avenir-BoldItalic.ttf|Avenir Next
+3|Avenir-Italic.ttf|Avenir Next
+3|Avenir.ttf|Avenir Next
 1|Aventador script.ttf
 1|Aventis Deco.ttf
 1|Aventura Normal.ttf|Aventura
@@ -1042,6 +1123,7 @@
 1|BadeganCalligraphy.ttf|Badegan Calligraphy
 1|BadeganScript.ttf|Badegan Script
 1|Badhead Typeface.ttf
+3|bahnschrift.ttf
 1|Bakery.ttf
 1|baline_script.ttf|Baline Script
 1|Balle-Masquerade.ttf
@@ -1106,6 +1188,24 @@
 1|Barlow-SemiBoldItalic.ttf|Barlow SemiBold
 1|Barlow-Thin.ttf|Barlow Thin
 1|Barlow-ThinItalic.ttf|Barlow Thin
+3|BarlowCondensed-Black.ttf|Barlow Condensed Black
+3|BarlowCondensed-BlackItalic.ttf|Barlow Condensed Black
+3|BarlowCondensed-Bold.ttf|Barlow Condensed
+3|BarlowCondensed-BoldItalic.ttf|Barlow Condensed
+3|BarlowCondensed-ExtraBold.ttf|Barlow Condensed ExtraBold
+3|BarlowCondensed-ExtraBoldItalic.ttf|Barlow Condensed ExtraBold
+3|BarlowCondensed-ExtraLight.ttf|Barlow Condensed ExtraLight
+3|BarlowCondensed-ExtraLightItalic.ttf|Barlow Condensed ExtraLight
+3|BarlowCondensed-Italic.ttf|Barlow Condensed
+3|BarlowCondensed-Light.ttf|Barlow Condensed Light
+3|BarlowCondensed-LightItalic.ttf|Barlow Condensed Light
+3|BarlowCondensed-Medium.ttf|Barlow Condensed Medium
+3|BarlowCondensed-MediumItalic.ttf|Barlow Condensed Medium
+3|BarlowCondensed-Regular.ttf|Barlow Condensed
+3|BarlowCondensed-SemiBold.ttf|Barlow Condensed SemiBold
+3|BarlowCondensed-SemiBoldItalic.ttf|Barlow Condensed SemiBold
+3|BarlowCondensed-Thin.ttf|Barlow Condensed Thin
+3|BarlowCondensed-ThinItalic.ttf|Barlow Condensed Thin
 1|barmeneb.ttf|Barmeno-ExtraBold
 1|Barocco Floral Initial.ttf
 1|Barocco Initial.ttf
@@ -1129,7 +1229,9 @@
 1|BAT.SHX
 1|BAT1.SHX
 1|BAT2.SHX
+3|Batang.shx
 1|Batik Deco.ttf
+3|Bau_hb.ttf|Bauhaus-Heavy-Bold
 1|bauhauhb.ttf|Bauhaus-Heavy
 1|Bauhaus Demibold Cyrillic.shx
 1|Bauhaus Heavy Cyrillic.shx
@@ -1202,6 +1304,8 @@
 1|Bellati.ttf
 1|BELLB.TTF|Bell MT
 1|bellevui.ttf|Bellevue
+3|BellGothicStd-Black.otf|Bell Gothic Std Black
+3|BellGothicStd-Bold.otf|Bell Gothic Std Light
 1|BELLI.TTF|Bell MT
 1|Bello-Script.ttf|Bello Script
 1|Bello-ScriptLigatures.ttf|Bello Script Ligatures
@@ -1267,6 +1371,44 @@
 1|BeVietnam-SemiBoldItalic.ttf|Be Vietnam SemiBold
 1|BeVietnam-Thin.ttf|Be Vietnam Thin
 1|BeVietnam-ThinItalic.ttf|Be Vietnam Thin
+3|BeVietnamPro-Black.otf|Be Vietnam Pro Black
+3|BeVietnamPro-Black.ttf|Be Vietnam Pro Black
+3|BeVietnamPro-BlackItalic.otf|Be Vietnam Pro Black
+3|BeVietnamPro-BlackItalic.ttf|Be Vietnam Pro Black
+3|BeVietnamPro-Bold.otf|Be Vietnam Pro
+3|BeVietnamPro-Bold.ttf|Be Vietnam Pro
+3|BeVietnamPro-BoldItalic.otf|Be Vietnam Pro
+3|BeVietnamPro-BoldItalic.ttf|Be Vietnam Pro
+3|BeVietnamPro-ExtraBold.otf|Be Vietnam Pro ExtraBold
+3|BeVietnamPro-ExtraBold.ttf|Be Vietnam Pro ExtraBold
+3|BeVietnamPro-ExtraBoldItalic.otf|Be Vietnam Pro ExtraBold
+3|BeVietnamPro-ExtraBoldItalic.ttf|Be Vietnam Pro ExtraBold
+3|BeVietnamPro-ExtraLight.otf|Be Vietnam Pro ExtraLight
+3|BeVietnamPro-ExtraLight.ttf|Be Vietnam Pro ExtraLight
+3|BeVietnamPro-ExtraLightItalic.otf|Be Vietnam Pro ExtraLight
+3|BeVietnamPro-ExtraLightItalic.ttf|Be Vietnam Pro ExtraLight
+3|BeVietnamPro-Italic.otf|Be Vietnam Pro
+3|BeVietnamPro-Italic.ttf|Be Vietnam Pro
+3|BeVietnamPro-Italic[wght].ttf|Be Vietnam Pro
+3|BeVietnamPro-Light.otf|Be Vietnam Pro Light
+3|BeVietnamPro-Light.ttf|Be Vietnam Pro Light
+3|BeVietnamPro-LightItalic.otf|Be Vietnam Pro Light
+3|BeVietnamPro-LightItalic.ttf|Be Vietnam Pro Light
+3|BeVietnamPro-Medium.otf|Be Vietnam Pro Medium
+3|BeVietnamPro-Medium.ttf|Be Vietnam Pro Medium
+3|BeVietnamPro-MediumItalic.otf|Be Vietnam Pro Medium
+3|BeVietnamPro-MediumItalic.ttf|Be Vietnam Pro Medium
+3|BeVietnamPro-Regular.otf|Be Vietnam Pro
+3|BeVietnamPro-Regular.ttf|Be Vietnam Pro
+3|BeVietnamPro-SemiBold.otf|Be Vietnam Pro SemiBold
+3|BeVietnamPro-SemiBold.ttf|Be Vietnam Pro SemiBold
+3|BeVietnamPro-SemiBoldItalic.otf|Be Vietnam Pro SemiBold
+3|BeVietnamPro-SemiBoldItalic.ttf|Be Vietnam Pro SemiBold
+3|BeVietnamPro-Thin.otf|Be Vietnam Pro Thin
+3|BeVietnamPro-Thin.ttf|Be Vietnam Pro Thin
+3|BeVietnamPro-ThinItalic.otf|Be Vietnam Pro Thin
+3|BeVietnamPro-ThinItalic.ttf|Be Vietnam Pro Thin
+3|BeVietnamPro[wght].ttf|Be Vietnam Pro
 1|BGOTHL.TTF|BankGothic Lt BT
 1|BGOTHM.TTF|BankGothic Md BT
 1|BHS-B.SHX
@@ -1282,8 +1424,12 @@
 1|BHS-T.SHX
 1|BHS.SHX
 1|Biancca script.ttf|Bianca
+3|BickhamScriptPro-Bold.otf|Bickham Script Pro Regular
+3|BickhamScriptPro-Regular.otf|Bickham Script Pro Regular
+3|BickhamScriptPro-Semibold.otf|Bickham Script Pro Semibold
 1|BIENHOA.TTF
 1|BIFOCLHH.SHX
+3|Big_Font.shx
 1|bigapple.ttf
 1|bigfont.shx
 1|BIGFONT1.SHX
@@ -1334,7 +1480,9 @@
 1|BINHTHI.TTF|Binhthuan
 1|BINHTHN.TTF|Binhthuan
 1|BINHTUY.TTF
+3|BirchStd.otf|Birch Std
 1|Birusa.ttf
+3|biTCH.shx
 1|BITCSN__.TTF|BitchSlap
 1|BITMAP_W.TTF|BitmapWide
 1|Bitter Villa.ttf
@@ -1386,6 +1534,7 @@
 1|Blacker Text Regular Italic.ttf|Blacker Text
 1|Blacker Text Regular.ttf|Blacker Text
 1|BlackFat.ttf
+3|BlackoakStd.otf|Blackoak Std
 1|Blackore.ttf
 1|BlackRose.ttf|Black Rose
 1|Blacktear Script.ttf
@@ -1663,7 +1812,16 @@
 1|Bruship-Regular.ttf|Bruship
 1|brushsbi.ttf|BrushScript
 1|BRUSHSCI.TTF|Brush Script MT
+3|BrushScriptStd.otf|Brush Script Std
 1|Brushylicious.ttf
+3|Brutek-Italic.otf|Brutek
+3|Brutek-Italic.ttf|Brutek
+3|Brutek-Regular.otf|Brutek
+3|Brutek-Regular.ttf|Brutek
+3|BrutekVN-Italic.otf|Brutek VN
+3|BrutekVN-Italic.ttf|Brutek VN
+3|BrutekVN-Regular.otf|Brutek VN
+3|BrutekVN-Regular.ttf|Brutek VN
 1|Brutus Type.ttf|Brutus
 1|BSSYM1.TTF|Bookshelf Symbol 1
 1|BSSYM2.TTF|Bookshelf Symbol 2
@@ -1711,6 +1869,16 @@
 1|CAD1WIN.SHX
 1|CAD2WIN.SHX
 1|CAD3WIN.SHX
+3|cadence-11.otf
+3|cadence-13.otf
+3|cadence-14.otf
+3|cadence-16.otf
+3|cadence-18.otf
+3|cadence-20.otf
+3|cadence-23.otf
+3|cadence-26.otf
+3|Cadhd.shx
+3|cadhl.shx
 1|CADNW-1.SHX
 1|Cafe de France Deco.ttf
 1|Cafe de France.ttf
@@ -1723,6 +1891,8 @@
 1|calibri.ttf
 1|calibrib.ttf|Calibri
 1|calibrii.ttf|Calibri
+3|calibril.ttf|Calibri Light
+3|calibrili.ttf|Calibri Light
 1|calibriz.ttf|Calibri
 1|CALIFB.TTF|Californian FB
 1|CALIFI.TTF|Californian FB
@@ -1753,6 +1923,8 @@
 1|Candara.ttf
 1|Candarab.ttf|Candara
 1|Candarai.ttf|Candara
+3|Candaral.ttf|Candara Light
+3|Candarali.ttf|Candara Light
 1|Candaraz.ttf|Candara
 1|Candlepin.ttf
 1|CANDY_H.TTF|CandysHand
@@ -1772,6 +1944,7 @@
 1|Capconst.TTF|CAPconstruct
 1|CapitalDryBrush.ttf|Capital Dry Brush
 1|Capitalist.ttf
+3|Capitals.shx
 1|Capitol Deco.ttf
 1|CAPONE.SHX
 1|CaptainJack.ttf|Captain Jack
@@ -1826,9 +1999,13 @@
 1|catfish line script.ttf
 1|Catfish script.ttf
 1|Catherine.ttf
+3|Catrinity-Regular.otf|Catrinity
 1|CatScratch.ttf
 1|Cavaler.ttf
+3|Caveat-Bold.ttf|Caveat
+3|Caveat-Regular.ttf|Caveat
 1|Cavendish modern.ttf
+3|Caxaeb.ttf|CAXA
 1|CB-HD.SHX
 1|CB-LD.SHX
 1|cb.shx
@@ -1868,6 +2045,9 @@
 1|CFRIZT.TTF
 1|CFS1.TTF
 1|CFS2.TTF
+3|cgd.shx
+3|Cgdh2.shx
+3|cgs.shx
 1|ch122.shx
 1|ch122big.shx
 1|ch131.shx
@@ -1887,8 +2067,13 @@
 1|CHANCE.SHX
 1|Chandele.ttf
 1|chaoscir.ttf|Chaotic Circuit
+3|ChaparralPro-Bold.otf|Chaparral Pro
+3|ChaparralPro-BoldIt.otf|Chaparral Pro
+3|ChaparralPro-Italic.otf|Chaparral Pro
+3|ChaparralPro-Regular.otf|Chaparral Pro
 1|CHAPI.SHX
 1|CHAR_FAST_FONT.shx
+3|CharlemagneStd-Bold.otf|Charlemagne Std
 1|Charlota Nouveau.ttf
 1|CHARTING.TTF
 1|CHASE_H.TTF|ChasesHand
@@ -1929,13 +2114,18 @@
 1|childish_reverie.ttf|Childish Reverie
 1|childish_reverie_doodles.ttf|Childish Reverie Doodles
 1|CHILLER.TTF
+3|China-old.shx
 1|CHINA.SHX
+3|China_ds.shx
+3|chinax.shx
 1|chineset.shx
 1|CHISEL-L.SHX
 1|CHISEL-M.SHX
 1|CHISEL-S.SHX
+3|Chisel.shx
 1|Chispa.ttf
 1|CHKNMICR.TTF|CheckNums-MICR
+3|chng.shx
 1|Chocogirl.ttf
 1|Chocolate Heart Left Swashes.ttf
 1|Chocolate Heart Love 2.ttf
@@ -1991,6 +2181,7 @@
 1|Cityallir script.ttf
 1|Cityallirscript.ttf|Cityallir script
 1|CITYB___.TTF|CityBlueprint
+3|ciwhs.shx
 1|CK.SHX
 1|CKAUFF1.TTF
 1|CKAUFF2.TTF
@@ -2157,7 +2348,9 @@
 1|COMIC.TTF|Comic Sans MS
 1|COMICBD.TTF|Comic Sans MS
 1|comicbookcommando.ttf|Comic Book Commando
+3|comici.ttf|Comic Sans MS
 1|comicstrip.ttf|Comic Strip
+3|comicz.ttf|Comic Sans MS
 1|COMIX_HL.TTF|ComixHighlight
 1|COMIX_HV.TTF|ComixHeavy
 1|comixhighlightregular.ttf|ComixHighlight
@@ -2221,6 +2414,8 @@
 1|COO_____.ttf|Courant
 1|COOPBL.TTF|Cooper Black
 1|cooperb.ttf|Cooper
+3|CooperBlackStd-Italic.otf|Cooper Std Black
+3|CooperBlackStd.otf|Cooper Std Black
 1|COOPERI.SHX
 1|CopaseticC.ttf
 1|copper.ttf
@@ -2237,6 +2432,8 @@
 1|corbel.ttf
 1|corbelb.ttf|Corbel
 1|corbeli.ttf|Corbel
+3|corbell.ttf|Corbel Light
+3|corbelli.ttf|Corbel Light
 1|corbelz.ttf|Corbel
 1|CORBU.SHX
 1|cordia.ttf|Cordia New
@@ -2249,6 +2446,16 @@
 1|cordiaz.ttf|Cordia New
 1|COREY_H.TTF|CoreysHand
 1|corinthian.ttf
+3|CormorantInfant-Bold.ttf|Cormorant Infant
+3|CormorantInfant-BoldItalic.ttf|Cormorant Infant
+3|CormorantInfant-Italic.ttf|Cormorant Infant
+3|CormorantInfant-Light.ttf|Cormorant Infant Light
+3|CormorantInfant-LightItalic.ttf|Cormorant Infant Light
+3|CormorantInfant-Medium.ttf|Cormorant Infant Medium
+3|CormorantInfant-MediumItalic.ttf|Cormorant Infant Medium
+3|CormorantInfant-Regular.ttf|Cormorant Infant
+3|CormorantInfant-SemiBold.ttf|Cormorant Infant SemiBold
+3|CormorantInfant-SemiBoldItalic.ttf|Cormorant Infant SemiBold
 1|CornDog.ttf
 1|Cornelia.ttf
 1|Cornelius.ttf
@@ -2368,6 +2575,10 @@
 1|CVWINRD.SHX
 1|CVWINRS.SHX
 1|CWG Sans.ttf
+3|CXGDT.shx
+3|CXGDT.ttf
+3|CXGDTSHP.shx
+3|cyd.shx
 1|CYRILLIC.SHX
 1|CYRILSTD.SHX
 1|CYRILTLC.SHX
@@ -2539,6 +2750,7 @@
 1|DINS.SHX
 1|dipedthick.ttf|DiPed Thick
 1|Direct step 0.1.ttf
+3|Dirt.shx
 1|DischargePro.ttf|Discharge Pro
 1|Disco 60-s.ttf
 1|DISKOTEQ.TTF|Diskoteque
@@ -2597,6 +2809,13 @@
 1|dopejam.ttf|Dope Jam
 1|Dorchester Script.ttf
 1|Dorothea Deco.ttf
+3|Dosis-Bold.ttf|Dosis
+3|Dosis-ExtraBold.ttf|Dosis ExtraBold
+3|Dosis-ExtraLight.ttf|Dosis ExtraLight
+3|Dosis-Light.ttf|Dosis Light
+3|Dosis-Medium.ttf|Dosis Medium
+3|Dosis-Regular.ttf|Dosis
+3|Dosis-SemiBold.ttf|Dosis SemiBold
 1|DOTFONT.SHX
 1|DRAIMAN1.SHX
 1|DRAKON.SHX
@@ -2684,6 +2903,9 @@
 1|Dystopia-Bold.ttf
 1|Dystopia-Regular.ttf
 1|Dystopia-Semirounded.ttf
+3|dytxt1.shx
+3|dytxt2.shx
+3|dytxt3.shx
 1|E111Viva.ttf|English111 Vivace BT
 1|East India CompanyC.ttf
 1|Eastside Motel.TTF
@@ -2693,6 +2915,7 @@
 1|ebrima.ttf
 1|ebrimabd.ttf|Ebrima
 1|Eccentric.ttf
+3|EccentricStd.otf|Eccentric Std
 1|Eckd_25.shx
 1|ECKD_310.SHX
 1|ECKD_35.SHX
@@ -2718,9 +2941,11 @@
 1|Egalite-Thin.ttf|Egalite Thin
 1|Egalite-ThinItalic.ttf|Egalite Thin Italic
 1|EGYPT-ARAB.SHX
+3|ehzdx.shx
 1|ELECTRON.SHX
 1|ELECTRON.TTF|Electronics
 1|Elektra.ttf
+3|element-icons.ttf|element
 1|elementric.ttf
 1|Eleonora.ttf
 1|elephani.ttf|Elephant
@@ -2863,7 +3088,9 @@
 1|EUROS_I.TTF|Eurose
 1|EUROSTIL.SHX
 1|EURR____.SHX
+3|EURR____.TTF|EuroRoman
 1|EURRO___.SHX
+3|EURRO___.TTF|EuroRoman
 1|Eurydice.ttf
 1|Euterpe Inline.ttf
 1|Euterpe.ttf
@@ -2928,6 +3155,7 @@
 1|FatTip.TTF
 1|Favorit Grotesk.ttf
 1|fbsbltc.ttf|Fatboy Slim BLTC (BRK)
+3|Fcleroy.shx
 1|FEATURE_CONTROL_SYMBOLS.shx
 1|Fedot.ttf
 1|FedraSerifA-Bold.ttf|FedraSerifA
@@ -2991,6 +3219,7 @@
 1|FFSMPLEX.SHX
 1|fgc_____.ttf|Franklin Cond. Gothic
 1|fgr_____.ttf|Franklin Gothic
+3|Fhgs.shx
 1|Fiddums Family.ttf
 1|Figurny.ttf
 1|fillmore.ttf
@@ -3626,8 +3855,13 @@
 1|Font Heads.ttf
 1|Font&furious Italic.ttf|font furious
 1|font-UVNGiaDinh_I.TTF|UVN Gia Dinh
+3|font.ttf|Raleway
 1|FONT060.shx
 1|FONT1.SHX
+3|Font199.ttf|HE-Helvetica
+3|font2.ttf|Arial Light
+3|Font200.ttf|HE-FrizQuadrata
+3|Font213.ttf|HE-Helvetica
 1|FONT68.SHX
 1|font75.shx
 1|font85.shx
@@ -3679,6 +3913,7 @@
 1|FrederikLowercase.ttf|Frederik Lowecase
 1|FrederikUppercase.ttf|Frederik Uppercase
 1|fredfont.ttf
+3|Free.shx
 1|Freedom-bold.ttf
 1|Freedom-light.ttf
 1|Freedom.ttf|freedom Script
@@ -3724,6 +3959,8 @@
 1|Fs.shx
 1|FS1.SHX
 1|FS64F.SHX
+3|fs64s.shx
+3|Fssx.shx
 1|FT2-O.SHX
 1|FT2-T.SHX
 1|FT2.SHX
@@ -3764,6 +4001,7 @@
 1|Future.ttf|the Future
 1|FUTURIS.SHX
 1|FUTURO.SHX
+3|Fz-MyEverything.ttf|Fz MyEverything
 1|G.SHX
 1|g12f13.shx
 1|g13f12d.shx
@@ -3773,6 +4011,9 @@
 1|Gabriela script.ttf
 1|Gabriola One.ttf
 1|Gabriola Two.ttf
+3|Gabriola.ttf
+3|gadugi.ttf
+3|gadugib.ttf|Gadugi
 1|GAIL_H.TTF|GailsHand
 1|Galatea Gothic Text.ttf
 1|Galatea-Black.ttf
@@ -3871,6 +4112,10 @@
 1|Garamond Swash Italic.ttf|Garamond Swash
 1|GARAMOND.SHX
 1|garamond.ttf
+3|GaramondPremrPro-It.otf|Garamond Premr Pro
+3|GaramondPremrPro-Smbd.otf|Garamond Premr Pro Smbd
+3|GaramondPremrPro-SmbdIt.otf|Garamond Premr Pro Smbd
+3|GaramondPremrPro.otf|Garamond Premr Pro
 1|garamoni.ttf|Garamond
 1|Garden Club Deco.ttf
 1|Gargantua Modern.ttf
@@ -3891,12 +4136,19 @@
 1|GB-LD.SHX
 1|GB.SHX
 1|gbcbig.shx
+3|gbcbig01.shx
 1|gbeitc.shx
 1|gbenor.shx
+3|gbhzfs.shx
+3|GBXWXT.shx
+3|gchz.shx
 1|GCM Fontone.ttf|GCMFontone
 1|GDT.SHX
+3|gdt.ttf
 1|GDT_____.SHX
+3|GDT_____.TTF|GDT
 1|GECKO.TTF
+3|geditxt.shx
 1|Gedung Sate Artdeco Shadow Basic stylic.ttf|Gedung Sate Artdeco SHDWstylic
 1|Gedung Sate Artdeco Shadow Basic.ttf|Gedung Sate Artdeco Shadowbasic
 1|Gedung sate Artdeco slice shadow.ttf|Gedung sate Artdeco sliceShadow
@@ -3907,6 +4159,7 @@
 1|genbold2.shx
 1|genhlvt.shx
 1|GENISO.SHX
+3|GENISO.ttf
 1|GENLTSHP.SHX
 1|GenoGrunge.ttf|Geno Grunge
 1|GenoRegular.ttf|Geno Regular
@@ -3947,13 +4200,17 @@
 1|gfmatildabold.ttf|GF Matilda bold
 1|gfmatildanormal.ttf|GF Matilda normal
 1|GGERMAN.SHX
+3|Gh9.shx
+3|GHD.SHX
 1|Ghetto Blasterz.ttf|(ghetto-blasterz)
 1|Ghost Dancer.ttf
+3|GHS.SHX
 1|GIADINB.TTF|Giadinh
 1|GIADINBI.TTF|Giadinh
 1|GIADINH.TTF
 1|GIADINI.TTF|Giadinh
 1|Giant.ttf
+3|GiddyupStd.otf|Giddyup Std
 1|GIF.SHX
 1|GIFFRD_H.TTF|GiffordsHand
 1|GIGI.TTF
@@ -4059,6 +4316,8 @@
 1|gost_b.shx
 1|GOST_B_0.shx
 1|GOST_BU.shx
+3|GOST_Common Italic.ttf|GOST Common
+3|GOST_Common.ttf|GOST Common
 1|GOST_WIN.SHX
 1|gosta.shx
 1|gosta_w.shx
@@ -4080,15 +4339,18 @@
 1|GOTHICE8.SHX
 1|GOTHICE9.SHX
 1|GOTHICE_.SHX
+3|GOTHICE_.TTF|GothicE
 1|gothicg.shx
 1|GOTHICG8.SHX
 1|GOTHICG9.SHX
 1|GOTHICG_.SHX
+3|GOTHICG_.TTF|GothicG
 1|gothici.shx
 1|GOTHICI.TTF|Century Gothic
 1|GOTHICI8.SHX
 1|GOTHICI9.SHX
 1|GOTHICI_.SHX
+3|GOTHICI_.TTF|GothicI
 1|GOUDOS.TTF|Goudy Old Style
 1|GOUDOSB.TTF|Goudy Old Style
 1|GOUDOSI.TTF|Goudy Old Style
@@ -4118,6 +4380,7 @@
 1|GRANT_H.TTF|GrantsHand
 1|GrantAntiqueC.ttf
 1|GranvilleС.ttf|GranvilleC
+3|GRAYSTROKE_REGULAR.otf|GRAYSTROKE
 1|Great Gatsby One.ttf
 1|Great Gatsby Two.ttf
 1|Greatesque Brush Script.ttf
@@ -4129,8 +4392,10 @@
 1|GREEK_I.TTF|Greek Diner Inline TT
 1|greekc.shx
 1|GREEKC__.SHX
+3|GREEKC__.TTF|GreekC
 1|greeks.shx
 1|GREEKS__.SHX
+3|GREEKS__.TTF|GreekS
 1|Green Eggs and Spam Outline.ttf|Green Eggs and Spam
 1|Green Eggs and Spam Regular.ttf|Green Eggs and Spam
 1|Green Type - Festa Classica Italic.ttf|Festa Classica
@@ -4163,16 +4428,21 @@
 1|GrotRough.TTF
 1|Grounday.ttf
 1|GrungeVoysla-Bold.ttf|Grunge Voysla
+3|gs.shx
+3|Gsc2.shx
+3|Gssb.shx
 1|Guatemala-Regular.ttf|Guatemala
 1|GUGK_2005.shx
 1|Gullami Rice.ttf
 1|GullamiRice.ttf|Gullami Rice
 1|gunhill.ttf
 1|GUOMAN.SHX
+3|Gvht.shx
 1|Gypsy Curse.ttf
 1|HADONG.TTF
 1|hafsafont (2).ttf|hafsa font
 1|HAIPHONG.TTF
+3|Haiwenhz.shx
 1|Hake.ttf
 1|HAKI.SHX
 1|Halftone Font.ttf
@@ -4213,6 +4483,7 @@
 1|handysanscondensed-distressed-webfont.ttf|Handy Sans Condensed Distressed
 1|handysanscondensed-distressedoblique-webfont.ttf|Handy Sans Condensed Distressed Oblique
 1|HANFRD_H.TTF|HanfordsHand
+3|Hangeul.shx
 1|Hangout.ttf
 1|Hannah Abbot Sans.ttf
 1|Hannah Abbot Swashes.ttf
@@ -4220,6 +4491,7 @@
 1|Hannah.ttf
 1|HANOI.SHX
 1|HANOI.TTF
+3|hans.shx
 1|Hantam Mereka.ttf
 1|Happy Ending Regular.ttf|Happy Ending
 1|HAPPYHOURS.ttf|HAPPYHOUR
@@ -4265,6 +4537,9 @@
 1|HCB-LD.SHX
 1|HCB.SHX
 1|HCOMX.SHX
+3|hd1.shx
+3|hdg.shx
+3|hdh.shx
 1|HDIEG.SHX
 1|HE Bonus 1.ttf|HE Bonus1
 1|HeadingCompressedPro-Bold.ttf|Heading Compressed Pro
@@ -4340,6 +4615,7 @@
 1|HELVBOL3.SHX
 1|HELVBOLD.SHX
 1|helvenbi.ttf|Helvetica-Narrow
+3|HELVETIC.SHX
 1|helvetic.ttf|Helvetica-Compressed
 1|helvetica-neue-bold-italic.ttf|Helvetica Neue
 1|helvetica-neue-bold.ttf|Helvetica Neue
@@ -4358,6 +4634,7 @@
 1|HELVINSH.TTF
 1|HELVINST.TTF
 1|HELVL.SHX
+3|HELVLGHT.SHX
 1|HELVLT0.SHX
 1|HELVLT2.SHX
 1|HELVLT3.SHX
@@ -4366,6 +4643,8 @@
 1|HELVO.SHX
 1|HELVOS.SHX
 1|HELVOUT.SHX
+3|HELVS.SHX
+3|Helvsap.shx
 1|Hemlok.ttf|Hemlock
 1|HEN_____.ttf|Helonia
 1|Henerale Bold Full.ttf|Henerale
@@ -4393,6 +4672,9 @@
 1|HeyBuddyMarker.ttf|Hey Buddy Marker
 1|HeyBuddyPencil.ttf|Hey Buddy Pencil
 1|HFL.SHX
+3|hgcadhz.shx
+3|hgs.shx
+3|hgtxt.shx
 1|hideline.ttf
 1|Hidelinealt.ttf
 1|Hidoku-Bold.ttf|Hidoku
@@ -4462,6 +4744,7 @@
 1|HM.SHX
 1|HM___.TTF|Heo May 1.1
 1|HMH__.TTF|Heo May Hoa 1.1
+3|Hmkxfs1.shx
 1|HMO.SHX
 1|HMP Jellyka Bees Antique Handwriting.ttf|HMP Jellyka BeesAntique Hand
 1|HNOTE.SHX
@@ -4471,6 +4754,7 @@
 1|HOB-T.SHX
 1|HOB.SHX
 1|hobo.ttf
+3|HoboStd.otf|Hobo Std
 1|HOIAN.TTF
 1|Holga.ttf
 1|Holiday Romance.ttf
@@ -4479,6 +4763,7 @@
 1|HOLLOW.SHX
 1|Hollyn Ornaments.ttf
 1|Hollyn.ttf
+3|holomdl2.ttf|HoloLens MDL2 Assets
 1|Holstein Bold.ttf|Holstein
 1|Holstein.ttf
 1|HOLY MOUNTAIN MODE.ttf
@@ -4508,6 +4793,8 @@
 1|HoneyBunny.ttf
 1|Honeyflower-Regular.ttf|Honeyflower
 1|hooteroll.ttf
+3|hopchn01.shx
+3|hopchn02.shx
 1|Hope Brush.ttf
 1|Hotel Cortes.ttf
 1|Hotel Paragon.ttf
@@ -4524,10 +4811,16 @@
 1|hpunk.ttf|Hawaiian Punk
 1|HS-M.SHX
 1|HS.SHX
+3|Hsa.shx
+3|Hsc.shx
+3|Hsg1.shx
 1|HShape.shx
+3|hsw.shx
 1|ht.shx
+3|Ht1.shx
 1|HTOWERT.TTF|High Tower Text
 1|HTOWERTI.TTF|High Tower Text
+3|Htsx.shx
 1|Htxt.shx
 1|HUB-HD.SHX
 1|HUEB.TTF|Hue
@@ -4553,10 +4846,17 @@
 1|Hustel.ttf
 1|HustyBrush.ttf|Husty Brush
 1|HVBO.SHX
+3|HVBOXL.SHX
 1|HVBS.SHX
+3|HVBSXL.SHX
 1|Hvl1.shx
 1|HVLO.SHX
+3|HVLOXL.SHX
 1|HVLS.SHX
+3|HVLSXL.SHX
+3|HVMOXL.SHX
+3|HVMS.SHX
+3|HVMSXL.SHX
 1|HVO.SHX
 1|HVSOLID.SHX
 1|HY___.TTF|HoangYen 1.1
@@ -4566,22 +4866,45 @@
 1|hypertension.ttf
 1|Hysteria Santa.ttf
 1|HZ.SHX
+3|hz2.shx
+3|Hzabd.shx
+3|hzD.shx
+3|Hzdf2.shx
 1|HZDX.SHX
+3|hzf.shx
 1|HZFA.SHX
+3|hzfs.shx
+3|hzfsbak.shx
+3|Hzfse.shx
+3|HzfsOrg.shx
+3|hzht.shx
+3|Hzk0.shx
 1|HZKT.SHX
 1|HZKX.SHX
+3|hzls.shx
 1|hzsix.shx
+3|hzst.shx
+3|Hztxt-1.shx
+3|hztxt.shx
 1|HZTXT1.SHX
 1|hztxt2.shx
+3|Hztxt22.shx
 1|hztxt_e.shx
+3|Hztxtbs.shx
+3|HztxtE.shx
+3|HZTXTO.shx
+3|Hztxtq.shx
 1|Hztxts.shx
 1|HZTXTTCH.SHX
+3|Hztxtx.shx
 1|HZWB.SHX
 1|HZXK.SHX
 1|HZXY.SHX
+3|Hzxy1.shx
 1|HZZY.SHX
 1|I Love Glitter.ttf
 1|I_GOTHIC.SHX
+3|ibmplex_regular.ttf|IBM Plex Sans Thin
 1|IC-complex.shx
 1|ic-dim.shx
 1|ic-gdt.SHX
@@ -4612,6 +4935,7 @@
 1|IMPACT.TTF
 1|Impossible.ttf
 1|IMPRISHA.TTF|Imprint MT Shadow
+3|Inconsolata-Bold.ttf|Inconsolata
 1|IndependentSans-Regular.ttf|Independent Sans
 1|IndependentScript-Regular.ttf|Independent Script
 1|IndependentScript-Vintage.ttf|Independent Script Vintage
@@ -4626,12 +4950,23 @@
 1|INK'B___.TTF|InK's ol' Bitch
 1|inkburrow.ttf
 1|iNked God.ttf
+3|Inkfree.ttf|Ink Free
 1|inkotsi.ttf
 1|insects.ttf
 1|insectserif.ttf|insect serif
 1|Insert your name here.ttf
 1|Inspiration.ttf
 1|InsurgentPro.ttf
+3|intecad.shx
+3|Inter-Black.ttf|Inter Black
+3|Inter-Bold.ttf|Inter
+3|Inter-ExtraBold.ttf|Inter ExtraBold
+3|Inter-ExtraLight.ttf|Inter ExtraLight
+3|Inter-Light.ttf|Inter Light
+3|Inter-Medium.ttf|Inter Medium
+3|Inter-Regular.ttf|Inter
+3|Inter-SemiBold.ttf|Inter SemiBold
+3|Inter-Thin.ttf|Inter Thin
 1|INTERNATIONALPLAYBOY.ttf|International Playboy
 1|Interstate Black.ttf|Interstate
 1|Interstate BlackCompressed.ttf|Interstate
@@ -4765,21 +5100,28 @@
 1|ISO9.SHX
 1|ISO_FONTLEFT.shx
 1|ISO_FONTRIGHT.shx
+3|isock.shx
 1|isocp.shx
 1|ISOCP1.SHX
 1|isocp2.shx
 1|ISOCP2__.SHX
+3|ISOCP2__.TTF|ISOCP2
 1|isocp3.shx
 1|ISOCP3__.SHX
+3|ISOCP3__.TTF|ISOCP3
 1|ISOCP___.SHX
+3|ISOCP___.TTF|ISOCP
 1|ISOCPEUI.TTF|ISOCPEUR
 1|ISOCPEUR.TTF
 1|isoct.shx
 1|isoct2.shx
 1|ISOCT2__.SHX
+3|ISOCT2__.TTF|ISOCT2
 1|isoct3.shx
 1|ISOCT3__.SHX
+3|ISOCT3__.TTF|ISOCT3
 1|ISOCT___.SHX
+3|ISOCT___.TTF|ISOCT
 1|ISOCTEUI.TTF|ISOCTEUR
 1|ISOCTEUR.TTF
 1|ISOEQ.SHX
@@ -4795,16 +5137,19 @@
 1|ITALIC8.SHX
 1|ITALIC9.SHX
 1|ITALIC__.SHX
+3|ITALIC__.TTF|Italic
 1|ITALIC_T.SHX
 1|italicc.shx
 1|ITALICC8.SHX
 1|ITALICC9.SHX
 1|ITALICC_.SHX
+3|ITALICC_.TTF|ItalicC
 1|ITALICS.shx
 1|italict.shx
 1|ITALICT8.SHX
 1|ITALICT9.SHX
 1|ITALICT_.SHX
+3|ITALICT_.TTF|ItalicT
 1|ITC-STUD.SHX
 1|ITCBLKAD.TTF|Blackadder ITC
 1|ITCEDSCR.TTF|Edwardian Script ITC
@@ -4839,9 +5184,11 @@
 1|Java Heritages Inner Shadow.ttf
 1|Java Heritages Regular.ttf
 1|JAVA.SHX
+3|javatext.ttf|Javanese Text
 1|Jay Bitvak.ttf
 1|jayneprinthand.ttf|Jayne Print
 1|jd.ttf|j.d.
+3|je.shx
 1|Jeans.ttf
 1|Jeffs Garage-Regular.ttf|Jeff's Garage
 1|Jeffs Garage-Sketch.ttf|Jeff's Garage
@@ -4852,6 +5199,8 @@
 1|JESSIE_H.TTF|JessiesHand
 1|Jeune Mousquetaire.ttf
 1|Jewel.ttf
+3|jg_hztxt.shx
+3|Jhd.shx
 1|JHONNY Handlettering.ttf
 1|Jibriel Lowcase Alt1.ttf
 1|Jibriel Lowcase Alt2.ttf
@@ -4865,6 +5214,7 @@
 1|Jikharev.shx
 1|jinkya.ttf|Jinky
 1|JKR - PECADOS.ttf
+3|Jlp-helv.shx
 1|joanna.ttf
 1|joannai.ttf|Joanna
 1|Jody.ttf
@@ -5008,6 +5358,7 @@
 1|Keyf Light.ttf
 1|Keyf Medium.ttf
 1|keyster.ttf
+3|kfnt.shx
 1|Khadija New.ttf
 1|Khadija Spurs 1.ttf
 1|Khadija Spurs 2.ttf
@@ -5017,6 +5368,7 @@
 1|Kharu.ttf
 1|KhmerUI.ttf|Khmer UI
 1|KhmerUIb.ttf|Khmer UI
+3|KHTCH.shx
 1|KIDNAP.TTF
 1|kids.ttf
 1|KievitOffcPro.ttf|Kievit Offc Pro
@@ -5060,6 +5412,7 @@
 1|kissita script.ttf|kissita
 1|KIT_H.TTF|KitsHand
 1|KLEPTOMANIAC.TTF
+3|Kletters.shx
 1|Klondike-Bold.ttf|Klondike Bold
 1|Klondike.ttf
 1|KLUE0001.TTF|Klue!
@@ -5075,9 +5428,17 @@
 1|Konrad-Modern.ttf
 1|Konstancia.ttf
 1|Konstrukto-Deco.ttf
+3|KORdansun.shx
+3|KORdouble.shx
+3|KORfast.shx
 1|KORGENE1.TTF|Korean Generic1
+3|korgothic.shx
 1|korinna.ttf
 1|KoRn.ttf|Kornucopia
+3|KORoldout.shx
+3|KORoutline.shx
+3|KORoutline1.shx
+3|KORsimple.shx
 1|Kortesia.ttf
 1|KOSALSAY.TTF|Kosal says hy
 1|Kosambi-Script.ttf|Kosambi
@@ -5086,15 +5447,30 @@
 1|KOUFICAD.SHX
 1|KOUFISM.SHX
 1|koyon.ttf
+3|KozGoPro-Bold.otf|Kozuka Gothic Pro B
+3|KozGoPro-ExtraLight.otf|Kozuka Gothic Pro EL
+3|KozGoPro-Heavy.otf|Kozuka Gothic Pro H
+3|KozGoPro-Light.otf|Kozuka Gothic Pro L
+3|KozGoPro-Medium.otf|Kozuka Gothic Pro M
+3|KozGoPro-Regular.otf|Kozuka Gothic Pro R
+3|KozMinPro-Bold.otf|Kozuka Mincho Pro B
+3|KozMinPro-ExtraLight.otf|Kozuka Mincho Pro EL
+3|KozMinPro-Heavy.otf|Kozuka Mincho Pro H
+3|KozMinPro-Light.otf|Kozuka Mincho Pro L
+3|KozMinPro-Medium.otf|Kozuka Mincho Pro M
+3|KozMinPro-Regular.otf|Kozuka Mincho Pro R
 1|KrankyPro.ttf|Kranky Pro
 1|krazykool.ttf
 1|KREMA.ttf
 1|kremlin.ttf
 1|krylg___.ttf|Krylon
+3|Kshp.shx
 1|KSHZ.shx
 1|kstk.shx
 1|kstkH.shx
 1|KStxt.shx
+3|Kt64f.shx
+3|kt64s.shx
 1|Ktochi.ttf
 1|KUDRIASH.SHX
 1|KUFI-1.SHX
@@ -5227,6 +5603,8 @@
 1|Larisa script.ttf
 1|LARRY_H.TTF|LarriesHand
 1|Las Vegas.ttf
+3|laserfont2.shx
+3|laserfont3.shx
 1|Last Light.ttf
 1|Lastochka.ttf
 1|latha.ttf
@@ -5256,6 +5634,16 @@
 1|Latinka Thin.ttf|Latinka-Thin
 1|LATINWD.TTF|Wide Latin
 1|latinwid.ttf|LatinWide
+3|Lato-Black.ttf|Lato Black
+3|Lato-BlackItalic.ttf|Lato Black
+3|Lato-Bold.ttf|Lato
+3|Lato-BoldItalic.ttf|Lato
+3|Lato-Italic.ttf|Lato
+3|Lato-Light.ttf|Lato Light
+3|Lato-LightItalic.ttf|Lato Light
+3|Lato-Regular.ttf|Lato
+3|Lato-Thin.ttf|Lato Hairline
+3|Lato-ThinItalic.ttf|Lato Hairline
 1|Lauren-Regular.ttf|Lauren
 1|Laurence Script.ttf|Laurence
 1|LavanderiaC.ttf
@@ -5280,8 +5668,11 @@
 1|Le Petit.ttf
 1|leafy-extended.ttf|Leafy Extended
 1|Ledger-Regular.ttf|Ledger
+3|LeelaUIb.ttf|Leelawadee UI
 1|leelawad.ttf|Leelawadee
 1|leelawdb.ttf|Leelawadee
+3|LeelawUI.ttf|Leelawadee UI
+3|LeelUIsl.ttf|Leelawadee UI Semilight
 1|Legacy Brush Script.ttf|Legacy Script
 1|Legacy.ttf
 1|LegacyScript.ttf|Legacy Script
@@ -5302,9 +5693,173 @@
 1|Lester Deco.ttf
 1|LETTER GIRLS SEXY.ttf|LETTER GILRS SEXY
 1|LETTER GIRLS.ttf
+3|LetterGothicStd-Bold.otf|Letter Gothic Std
+3|LetterGothicStd-BoldSlanted.otf|Letter Gothic Std
+3|LetterGothicStd-Slanted.otf|Letter Gothic Std
+3|LetterGothicStd.otf|Letter Gothic Std
 1|Level-Regular.ttf|Level
 1|Levinson Deco.ttf
 1|Levinson Decoretta.ttf
+3|LF Ahsing.ttf
+3|LF Akbaal.ttf
+3|LF Alkatra.ttf
+3|LF Amigh.ttf
+3|LF Amoresa.ttf
+3|LF Anaktoria.ttf
+3|LF Angelica.ttf
+3|LF Aniyah Script.ttf|LF Aniyah
+3|LF Aquiline Two.ttf|LF Aquiline Two Med
+3|LF Archer Bold Pro.ttf|LF Archer
+3|LF Archer Book Pro.ttf|LF Archer Light
+3|LF Aretha Bridge.ttf
+3|LF Argue.ttf
+3|LF Austyns Sakyra Italic.ttf|LF Austyns Sakyra
+3|LF Austyns Sakyra Regular.ttf|LF Austyns Sakyra
+3|LF Avalen Rekas.ttf
+3|LF Avinga.ttf
+3|LF Axel Bold.ttf|Axel
+3|LF Axel Regular.ttf|LF Axel
+3|LF Belanosima.ttf
+3|LF Berishye.ttf
+3|LF Bi.ttf
+3|LF Bing Boss.ttf
+3|LF Block.ttf
+3|LF BolgifamScript.ttf|LF Bolgifam Script
+3|LF Brainstroke Condensed.ttf|LF Brainstroke Cond
+3|LF Bridget.ttf
+3|LF Brotherhood Script.ttf
+3|LF Brutal.ttf|LF Brutal Font Pro
+3|LF Budge.ttf
+3|LF Cadet.ttf
+3|LF Catherine.ttf
+3|LF CEZANNE.ttf
+3|LF CHABUL.ttf
+3|LF Chalkcoal.ttf
+3|LF Chapbook - Italic.ttf|LF Chapbook
+3|LF Cheese Milky.ttf
+3|LF Cherry Blossom - SemiBold.ttf|LF CherryBlossomSB-GF
+3|LF Cherry Blossom.ttf
+3|LF Christmas Fecsival.ttf
+3|LF Cinnamon.ttf
+3|LF Citation.ttf
+3|LF Curve Retro.ttf
+3|LF Cute Mint Choco.ttf|LF Cute Mint Choco YuLetters
+3|LF Cutline.ttf
+3|LF Cyrene.ttf|LF Cyrene Advanced
+3|LF Daizen.ttf
+3|LF Desirable Calligraphy.ttf
+3|LF Didoska.ttf
+3|LF Discoteca Rounded.ttf
+3|LF Distant Stroke.ttf|LF Distant Stroke Med
+3|LF ED Aughris.ttf
+3|LF Fagibestin.ttf
+3|LF Feinlag.ttf
+3|LF Finura Italic.ttf|LF Finura
+3|LF Finura Roman.ttf|LF Finura
+3|LF French Kiss.ttf
+3|LF Galiano Text.ttf
+3|LF Geizer.ttf
+3|LF Gelato Fresco Regular.ttf|LF Gelato Fresco
+3|LF Glifta Italic.ttf|LF Glifta
+3|LF Glifta Regular.ttf|LF Glifta
+3|LF Glitzier.ttf
+3|LF Gosha Sans Regular.ttf|LF Gosha Sans
+3|LF GoshaSans Bold.ttf|LF Gosha Sans
+3|LF GoshaSans Light.ttf|LF Gosha Sans Light
+3|LF Graffiti Classic.ttf
+3|LF H.H. Samuel.ttf|LF H.H. Samuel Black UltCond
+3|LF Hatter Display Pro.ttf
+3|LF Hatton Light.ttf
+3|LF Hatton Medium.ttf|LF Hatton Med
+3|LF Hatton Regular.ttf|LF Hatton
+3|LF Helenita Dos.ttf
+3|LF Hey Comic.ttf
+3|LF Hi Barbie.ttf
+3|LF Histogram.ttf
+3|LF Hit The Road.ttf
+3|LF Hoshiko Satsuki.ttf
+3|LF Huggie Bunny.ttf
+3|LF HYHuaGuan.ttf|LF HYHuaGuan Med W
+3|LF IFC LOS BANDITOS.ttf|LF I.F.C. LOS BANDITOS
+3|LF Jambie.ttf
+3|LF JasmineUPC.ttf|LFJasmineUPC
+3|LF JNR-SB-Font.ttf
+3|LF Klaristha.ttf|lf Klaristha ExtLt
+3|LF Lagona.ttf
+3|LF Louise.ttf
+3|LF Loyola Pro.ttf|LF Loyola Pro LoyolaPro
+3|LF Luna Morta Mystical.ttf
+3|LF Mackin.ttf
+3|LF Magic School One.ttf
+3|LF Magic Story.ttf
+3|LF Maison Neue Book.ttf|LF Maison Neue
+3|LF Malam Poek.ttf|Malam Poek
+3|LF Masmuseh.ttf
+3|LF Megivia Italic.ttf
+3|LF Migra.ttf
+3|LF Mileast.ttf
+3|LF Milven.ttf
+3|LF Minecraft Ten.ttf
+3|LF Mithella.ttf
+3|LF Monarda.ttf
+3|LF MOONLuvMallow-Semibold.ttf|LF MOONLuvMallow
+3|LF Negrita Pro.ttf|LF Negrita Pro NegritaPro
+3|LF Neofolia.ttf
+3|LF Nghich Thuy Han.ttf
+3|LF Nova Square.ttf
+3|LF Oregano Italic.ttf|LF Oregano
+3|LF Oregano Regular.ttf|LF Oregano
+3|LF Palm Canyon Drive.ttf
+3|LF Panamericana Uno.ttf|LF Panamericana SemCond Uno
+3|LF Picturama Alternate.ttf
+3|LF Picturama Founder.ttf
+3|LF Playful.ttf
+3|LF Plumage.ttf
+3|LF Pontiff Wide.ttf
+3|LF Providence.ttf|LF Providence Med Sans
+3|LF Pushkin.ttf
+3|LF Queen of Silence.ttf
+3|LF Quttilena.ttf
+3|LF Rancho.ttf
+3|LF Ratna.ttf
+3|LF Refrigerator Deluxe.ttf
+3|LF Reggae One.ttf
+3|LF Rochester.ttf
+3|LF Rose Gard.ttf
+3|LF Runholdy.ttf
+3|LF Sacred Letter.ttf
+3|LF Saga Arjuna.ttf
+3|LF Sandraloka.ttf
+3|LF Satisfy.ttf
+3|LF Scaver Regular.ttf|LF Scaver
+3|LF Shantay.ttf
+3|LF Smile Delight.ttf
+3|LF Sounds Analog.ttf
+3|LF Splendid Script.ttf
+3|LF Spookyy.ttf
+3|LF Stager Italic.ttf|LF Stager
+3|LF Stager Regular.ttf|LF Stager
+3|LF Stardew Valley ALL CAPS.ttf|LF Stardew Valley AllCaps
+3|LF Storm Fighter.ttf
+3|LF Streetbrush.ttf
+3|LF Study Notes.ttf|LF Study Notes StudyNotesJyllyco
+3|LF Sue Ellen Francisco.ttf
+3|LF Sweet Peachy.ttf
+3|LF Symphony Pro.ttf
+3|LF TAN Jambore.ttf|LF TAN Jambore Display
+3|LF Thang.ttf|LF Thang Regular
+3|LF Thegora.ttf
+3|LF Thesignature.ttf
+3|LF Tisk.ttf
+3|LF Tratex Svart.ttf|LF TratexSvart
+3|LF Tratex Vit.ttf|LF TratexVit
+3|LF Verlag Bold.ttf|LF Verlag
+3|LF Verlag-Book.ttf|LF Verlag Light
+3|LF Vermin Verile.ttf
+3|LF Vintage Goods.ttf
+3|LF Virlyn.ttf
+3|LF Viva La Fiesta - Uno Base.ttf
+3|LF Winstgue.ttf
 1|LFAX.TTF|Lucida Fax
 1|LFAXD.TTF|Lucida Fax
 1|LFAXDI.TTF|Lucida Fax
@@ -5334,6 +5889,7 @@
 1|LiberalCondensed-Thin.ttf|Liberal Condensed Thin
 1|LiberalCondensed-Ultrabold.ttf|Liberal Condensed Ultrabold
 1|LiberalCondensed-Ultralight.ttf|Liberal Condensed Ultralight
+3|LiberationSans-Regular.ttf|Liberation Sans
 1|Liberty.ttf|Liberty TL
 1|LIBRTY_H.TTF|LibertysHand
 1|Lightning Script.ttf
@@ -5352,6 +5908,8 @@
 1|LITHEB.TTF|Lithe
 1|LITHL.TTF|LitheLight
 1|lithogrb.ttf|Lithograph
+3|LithosPro-Black.otf|Lithos Pro Regular
+3|LithosPro-Regular.otf|Lithos Pro Regular
 1|LITHXB.TTF|LitheExtrabold
 1|Little Venice.ttf
 1|Little_Seahorse-Regular.ttf|Little_Seahorse
@@ -5487,6 +6045,7 @@
 2|luxurious_line-webfont.ttf|Luxurious Line
 2|lvnm.ttf|Levenim MT
 2|lvnmbd.ttf|Levenim MT
+3|LXGWWenKaiMono-Medium.ttf|LXGW WenKai Mono Medium
 2|lydiani.ttf|Lydian
 2|Lyrica Deco.ttf
 1|LZ3_HNT.SHX
@@ -5499,6 +6058,7 @@
 1|MAC.SHX
 2|MacbethC.ttf
 2|Machaon.ttf
+3|MACHINE.SHX
 2|Macho Black Italic.ttf|Macho-BlackItalic
 2|Macho Black.ttf|Macho-Black
 2|Macho Bold Italic.ttf|Macho-BoldItalic
@@ -5546,6 +6106,9 @@
 2|MajorMonoDisplay-Regular.ttf|Major Mono Display
 2|Makler Deco.ttf
 2|MalarstvoBlack.ttf
+3|malgun.ttf|Malgun Gothic
+3|malgunbd.ttf|Malgun Gothic
+3|malgunsl.ttf|Malgun Gothic Semilight
 2|MalloryScript-Regular.ttf|Mallory Script
 2|Mallows.ttf
 2|Maloishe.ttf
@@ -5702,6 +6265,7 @@
 1|MATBANG.SHX
 2|matelda.ttf
 2|matelda_1.ttf|matelda
+3|MaterialCommunityIcons.ttf|Material Design Icons
 2|Matilda script.ttf
 2|Matilda.ttf
 2|MATISSE_.TTF|Matisse ITC
@@ -5769,6 +6333,7 @@
 2|Megapolis Deco.ttf
 2|Megiline.ttf
 2|Meglapho.ttf|Meglaphoid
+3|Mehantxt.shx
 2|Melancolie Alternate.ttf
 2|Melancolie.ttf
 2|Melange Nouveau.ttf
@@ -5802,6 +6367,7 @@
 2|Merpati.ttf
 2|merscrb.ttf|MercuriusScript
 2|MesaVerdeC.ttf
+3|MesquiteStd.otf|Mesquite Std
 2|Metal Ink.ttf
 2|METALORD.TTF|Metal Lord
 2|Meteorit Deco.ttf
@@ -5872,6 +6438,16 @@
 2|Minerva.ttf
 1|Miniature Bold Italic.shx
 1|Miniature Bold.shx
+3|MinionPro-Bold.otf|Minion Pro
+3|MinionPro-BoldCn.otf|Minion Pro Cond
+3|MinionPro-BoldCnIt.otf|Minion Pro Cond
+3|MinionPro-BoldIt.otf|Minion Pro
+3|MinionPro-It.otf|Minion Pro
+3|MinionPro-Medium.otf|Minion Pro Med
+3|MinionPro-MediumIt.otf|Minion Pro Med
+3|MinionPro-Regular.otf|Minion Pro
+3|MinionPro-Semibold.otf|Minion Pro SmBd
+3|MinionPro-SemiboldIt.otf|Minion Pro SmBd
 1|mipGost.shx
 1|MIR1_HNT.SHX
 1|MIR1HNT1.SHX
@@ -5917,6 +6493,8 @@
 2|MLTokyoAurora-Bold.ttf|ML Tokyo Aurora Bold
 2|MLTokyoAurora-Regular.ttf|ML Tokyo Aurora
 2|MLTokyoAurora-Sans.ttf|ML Tokyo Aurora Sans
+3|mmrtext.ttf|Myanmar Text
+3|mmrtextb.ttf|Myanmar Text
 2|Mobile Sans.ttf
 2|Mobsters.ttf
 2|Mochafloat Script.ttf|Mochafloat
@@ -5947,6 +6525,10 @@
 2|Mona LisaC.ttf
 2|monbaiti.ttf|Mongolian Baiti
 2|Monica Script Pro.ttf
+3|mono-bold-italic.ttf|Source Code Pro ExtraLight
+3|mono-bold.ttf|Source Code Pro ExtraLight
+3|mono-italic.ttf|Source Code Pro ExtraLight
+3|mono-regular.ttf|Source Code Pro ExtraLight
 1|MONOARCH.SHX
 1|MONOFAST.SHX
 2|Monolisk-Black.ttf|Monolisk Black
@@ -5961,15 +6543,20 @@
 2|Monolisk-SemiBoldItalic.ttf|Monolisk SemiBold
 1|MONOQUIK.SHX
 1|MONOS.SHX
+3|Monos.ttf|Monospac821 BT
 1|MONOSB.SHX
+3|Monosb.ttf|Monospac821 BT
 1|MONOSBI.SHX
+3|Monosbi.ttf|Monospac821 BT
 1|MONOSI.SHX
+3|Monosi.ttf|Monospac821 BT
 1|MONOSIMP.SHX
 1|MONOTITL.SHX
 1|monotxt.shx
 1|MONOTXT8.SHX
 1|MONOTXT9.SHX
 1|MONOTXT_.SHX
+3|MONOTXT_.TTF|Monotxt
 2|Monotype  - Gill Sans Nova Bold Italic.ttf|Gill Sans Nova Book
 2|Monotype  - Gill Sans Nova Bold.ttf|Gill Sans Nova Book
 2|Monotype  - Gill Sans Nova Book Italic.ttf|Gill Sans Nova Book
@@ -6029,8 +6616,25 @@
 2|Monti-Decor A.ttf
 2|Monti-Decor B.ttf
 2|Montresor.ttf
+3|Montserrat-Black.ttf|Montserrat Black
+3|Montserrat-BlackItalic.ttf|Montserrat Black
 2|Montserrat-Bold.ttf|Montserrat
+3|Montserrat-BoldItalic.ttf|Montserrat
+3|Montserrat-ExtraBold.ttf|Montserrat ExtraBold
+3|Montserrat-ExtraBoldItalic.ttf|Montserrat ExtraBold
+3|Montserrat-ExtraLight.ttf|Montserrat ExtraLight
+3|Montserrat-ExtraLightItalic.ttf|Montserrat ExtraLight
+3|Montserrat-Italic.ttf|Montserrat
+3|Montserrat-Light.ttf|Montserrat Light
+3|Montserrat-LightItalic.ttf|Montserrat Light
+3|Montserrat-Medium.ttf|Montserrat Medium
+3|Montserrat-MediumItalic.ttf|Montserrat Medium
 2|Montserrat-Regular.ttf|Montserrat
+3|Montserrat-SemiBold.ttf|Montserrat SemiBold
+3|Montserrat-SemiBoldItalic.ttf|Montserrat SemiBold
+3|Montserrat-Thin.ttf|Montserrat Thin
+3|Montserrat-ThinItalic.ttf|Montserrat Thin
+3|montserrat_regular.ttf|Montserrat Thin
 2|MONTY_H.TTF|MontysHand
 2|moolbor.ttf|MoolBoran
 2|Moon & Sun.ttf|MoonLight
@@ -6077,7 +6681,10 @@
 2|MrsBerry-Shade.ttf
 2|MrsBerry-Shaded.ttf
 1|MSD.SHX
+3|msdefault.shx
 1|MSIMPLEX.SHX
+3|MST_STC.shx
+3|MSUIGHUB.TTF|Microsoft Uighur
 2|msuighur.ttf|Microsoft Uighur
 2|msyi.ttf|Microsoft Yi Baiti
 2|MTCORSVA.TTF|Monotype Corsiva
@@ -6129,9 +6736,21 @@
 2|MTPROX16.TTF|Proxy 8
 2|MTPROX18.TTF|Proxy 9
 2|MTPROXY0.TTF|Proxy 1
+3|MTPROXY1.TTF|Proxy 1
 1|MTPROXY2.SHX
+3|MTPROXY2.TTF|Proxy 2
 1|MTPROXY3.SHX
+3|MTPROXY3.TTF|Proxy 3
 1|MTPROXY4.SHX
+3|MTPROXY4.TTF|Proxy 4
+3|MTPROXY5.TTF|Proxy 5
+3|MTPROXY6.TTF|Proxy 6
+3|MTPROXY7.TTF|Proxy 7
+3|MTPROXY8.TTF|Proxy 8
+3|MTPROXY9.TTF|Proxy 9
+3|MTPROXYA.TTF|Proxy 2
+3|MTPROXYC.TTF|Proxy 3
+3|MTPROXYE.TTF|Proxy 4
 2|MTSORTS.TTF|Monotype Sorts
 2|Muller Black Italic.ttf|Muller Black
 2|Muller Black.ttf
@@ -6177,6 +6796,7 @@
 2|Muller UltraBlack.ttf
 2|Muller UltraLight Italic.ttf|Muller UltraLight
 2|Muller UltraLight.ttf
+3|MultiTypeGamerChess-Regular.otf|MultiType Gamer Chess
 1|MULTPLIL.SHX
 1|MULTPLNH.SHX
 1|MULTPLNL.SHX
@@ -6199,6 +6819,16 @@
 2|MyFairCody-L.ttf|My Fair Cody
 2|MyFairCody-R.ttf|My Fair Cody
 2|MyHand.ttf|My Hand
+3|MyriadPro-Bold.otf|Myriad Pro
+3|MyriadPro-BoldCond.otf|Myriad Pro Cond
+3|MyriadPro-BoldCondIt.otf|Myriad Pro Cond
+3|MyriadPro-BoldIt.otf|Myriad Pro
+3|MyriadPro-Cond.otf|Myriad Pro Cond
+3|MyriadPro-CondIt.otf|Myriad Pro Cond
+3|MyriadPro-It.otf|Myriad Pro
+3|MyriadPro-Regular.otf|Myriad Pro
+3|MyriadPro-Semibold.otf|Myriad Pro Light
+3|MyriadPro-SemiboldIt.otf|Myriad Pro Light
 2|MysteryQuestPro.ttf|Mystery Quest Pro
 2|mystical.ttf
 2|Mystique-Regular.ttf|Mystique
@@ -6307,6 +6937,7 @@
 2|newcnabi.ttf|NewCentury-Narrow
 2|NEWELL_H.TTF|NewellsHand
 2|newsgoth.ttf|NewsGothic
+3|Newtxt.shx
 2|NewYork-Regular.ttf|New York
 2|NF_Appalachi.ttf|Appalachi
 2|NF_Appalachi_Bold.ttf|Appalachi
@@ -6326,6 +6957,7 @@
 2|NgopiDoken-Regular.ttf|Ngopi Doken
 2|NgopiDoken-Rounded.ttf|Ngopi Doken Rounded
 2|NgopiDoken-Shadow.ttf|Ngopi Doken Shadow
+3|Ngsw.shx
 1|NH-HD.SHX
 1|NH-LD.SHX
 1|NH.SHX
@@ -6350,6 +6982,9 @@
 2|Nightamore.ttf
 2|NIGHTCOU.TTF|Night Court
 1|NIKN.SHX
+3|Nirmala.ttf|Nirmala UI
+3|NirmalaB.ttf|Nirmala UI
+3|NirmalaS.ttf|Nirmala UI Semilight
 2|Noah Black Italic.ttf|Noah Black
 2|Noah Black.ttf
 2|Noah Bold Italic.ttf|Noah
@@ -6438,6 +7073,15 @@
 2|Nostalgic Script.ttf
 2|Not So Stout Deco.ttf
 1|NOTING.SHX
+3|NotoSans-Bold.ttf|Noto Sans
+3|NotoSans-BoldItalic.ttf|Noto Sans
+3|NotoSans-Italic.ttf|Noto Sans
+3|NotoSans-Regular.ttf|Noto Sans
+3|notosans_regular.ttf|Noto Sans
+3|NotoSerif-Bold.ttf|Noto Serif
+3|NotoSerif-BoldItalic.ttf|Noto Serif
+3|NotoSerif-Italic.ttf|Noto Serif
+3|NotoSerif-Regular.ttf|Noto Serif
 2|Notulen.ttf
 2|Nouradilla.ttf
 1|NOUTLINE.SHX
@@ -6455,6 +7099,10 @@
 2|Nudos.ttf
 2|nueva.ttf
 2|nuevabe.ttf|Nueva-BoldExtended
+3|NuevaStd-BoldCond.otf|Nueva Std Cond
+3|NuevaStd-BoldCondItalic.otf|Nueva Std Cond
+3|NuevaStd-Cond.otf|Nueva Std Cond
+3|NuevaStd-CondItalic.otf|Nueva Std Cond
 1|NUOC.SHX
 1|NUOC1.SHX
 2|nuptiasi.ttf|NuptialScript
@@ -6473,6 +7121,7 @@
 1|OBH.SHX
 2|Oceana Modern.ttf
 2|OCRAEXT.TTF|OCR A Extended
+3|OCRAStd.otf|OCR A Std
 2|OctoberStorm.ttf|October Storm
 2|OctopusBold.ttf|Octopus Bold
 2|OctopusBoldGrunge.ttf|Octopus Bold Grunge
@@ -6523,6 +7172,16 @@
 2|one8seve.TTF|one8seven
 2|Onevia-Regular.ttf|Onevia
 2|ONYX.TTF
+3|OpenSans-Bold.ttf|Open Sans
+3|OpenSans-BoldItalic.ttf|Open Sans
+3|OpenSans-ExtraBold.ttf|Open Sans ExtraBold
+3|OpenSans-ExtraBoldItalic.ttf|Open Sans ExtraBold
+3|OpenSans-Italic.ttf|Open Sans
+3|OpenSans-Light.ttf|Open Sans Light
+3|OpenSans-LightItalic.ttf|Open Sans Light
+3|OpenSans-Regular.ttf|Open Sans
+3|OpenSans-SemiBold.ttf|Open Sans SemiBold
+3|OpenSans-SemiBoldItalic.ttf|Open Sans SemiBold
 2|OPHELOS.ttf
 1|OPT-B.SHX
 1|OPT-BO.SHX
@@ -6539,6 +7198,8 @@
 2|oranda.ttf
 1|ORATORC.SHX
 1|ORATORS.SHX
+3|OratorStd-Slanted.otf|Orator Std
+3|OratorStd.otf|Orator Std
 1|ORATORT.SHX
 2|Orbita Decor.ttf
 2|Orbita.ttf
@@ -6556,8 +7217,19 @@
 2|ORSON_H.TTF|OrsonsHand
 2|Oscar Script Fix.ttf
 2|Oscar Script.ttf|Oscar Script Normal
+3|osifont-gpl2fe.ttf|osifont
+3|osifont-italic.ttf|osifont
+3|osifont-lgpl3fe.ttf|osifont
+3|osifont.ttf
 2|Osiris.ttf
+3|Oswald-Bold.ttf|Oswald
+3|Oswald-ExtraLight.ttf|Oswald ExtraLight
+3|Oswald-Light.ttf|Oswald Light
+3|Oswald-Medium.ttf|Oswald Medium
+3|Oswald-Regular.ttf|Oswald
+3|Oswald-SemiBold.ttf|Oswald SemiBold
 2|oswald-vnf-regular.ttf|Oswald VNF
+3|OUTLINE.SHX
 2|OUTLOOK.TTF|MS Outlook
 2|overexpose.ttf|Over Expose
 2|overjoyed highlight.ttf|overjoyed
@@ -6572,6 +7244,9 @@
 1|p151.shx
 1|p151big.shx
 2|P22OperinaPro.ttf|P22 Operina Pro
+3|P47-HD.SHX
+3|P47-LD.SHX
+3|P47.SHX
 1|PA-VERT.SHX
 2|Packard Modern.ttf
 2|Padaloma.ttf
@@ -6614,6 +7289,7 @@
 2|Panghegar.ttf
 2|Panorama Deco.ttf
 1|PANROMAN.SHX
+3|PANROMAN.TTF
 2|PantagruelC.ttf
 2|Panthers.ttf
 2|papamanoaoe.ttf|PapaMano AOE
@@ -6656,6 +7332,10 @@
 2|Patricia Script.ttf
 2|Patrick Pie Sans.ttf
 2|Patrick Pie Script.ttf
+3|Patriot-Bold.otf|Patriot Bold
+3|Patriot-Medium.otf|Patriot Medium
+3|Patriot-Normal.otf|Patriot Normal
+3|Patriot-Regular.otf|Patriot
 2|Patyfont.ttf
 2|Paunchy.ttf
 1|PC.SHX
@@ -6665,6 +7345,7 @@
 2|PCW_BI.TTF|PCW-Times
 2|PCW_I.TTF|PCW-Times
 2|pdark.ttf|Perfect Dark (BRK)
+3|Pdatxt.shx
 2|peabo.ttf
 2|Peach Cream.ttf
 2|Peak.ttf
@@ -6862,6 +7543,7 @@
 2|Pitch Display Italic.ttf|Pitch Display
 2|Pitch Display Regular.ttf|Pitch Display
 2|PIZZADUDEFATOUTLINE.ttf
+3|pkpmeng.shx
 2|planetbenson.ttf|Planet Benson
 2|PLANETNS.TTF|Planet NS
 2|PlanetRouge-Rough.ttf|Planet Rouge
@@ -6925,6 +7607,7 @@
 2|Ponderous Regular Outline.ttf|Ponderous
 2|Pony-Regular.ttf|Pony
 2|POORICH.TTF|Poor Richard
+3|PoplarStd.otf|Poplar Std
 2|PORCELAI.ttf|Porcelain
 2|Port-Arthur.ttf
 2|PorterRoughFT-Oblique.ttf|Porter Rough FT Oblique
@@ -6961,6 +7644,7 @@
 2|Preciosa.ttf
 2|presiden.ttf|President
 2|Prestige.ttf
+3|PrestigeEliteStd-Bd.otf|Prestige Elite Std
 2|Pret-a-Porter Deco.ttf
 2|Pretoria Deco.ttf
 2|Pretty Girls.ttf|Pretty Girls Script
@@ -7122,6 +7806,32 @@
 2|Rainbows Queen Curly.ttf
 2|Rainbows Queen.ttf
 2|RainyDays.ttf
+3|RakutenSansUIApp-Bold.ttf|Rakuten Sans
+3|RakutenSansUIApp-BoldItali.ttf|Rakuten Sans
+3|RakutenSansUIApp-Italic.ttf|Rakuten Sans
+3|RakutenSansUIApp-Regular.ttf|Rakuten Sans
+3|RakutenSerifApp-Bold.ttf|Rakuten Serif
+3|RakutenSerifApp-BoldItalic.ttf|Rakuten Serif
+3|RakutenSerifApp-Italic.ttf|Rakuten Serif
+3|RakutenSerifApp-Regular.ttf|Rakuten Serif
+3|Raleway-Black.ttf|Raleway Black
+3|Raleway-BlackItalic.ttf|Raleway Black
+3|Raleway-Bold.ttf|Raleway
+3|Raleway-BoldItalic.ttf|Raleway
+3|Raleway-ExtraBold.ttf|Raleway ExtraBold
+3|Raleway-ExtraBoldItalic.ttf|Raleway ExtraBold
+3|Raleway-ExtraLight.ttf|Raleway ExtraLight
+3|Raleway-ExtraLightItalic.ttf|Raleway ExtraLight
+3|Raleway-Italic.ttf|Raleway
+3|Raleway-Light.ttf|Raleway Light
+3|Raleway-LightItalic.ttf|Raleway Light
+3|Raleway-Medium.ttf|Raleway Medium
+3|Raleway-MediumItalic.ttf|Raleway Medium
+3|Raleway-Regular.ttf|Raleway
+3|Raleway-SemiBold.ttf|Raleway SemiBold
+3|Raleway-SemiBoldItalic.ttf|Raleway SemiBold
+3|Raleway-Thin.ttf|Raleway Thin
+3|Raleway-ThinItalic.ttf|Raleway Thin
 2|RALPH_H.TTF|RalphsHand
 1|RAMADAN.SHX
 2|Ramona Modern.ttf
@@ -7150,6 +7860,7 @@
 2|RAVIE.TTF
 2|Raw.ttf
 2|Raymonda Deco.ttf
+3|Rdm.shx
 2|Reading This Bold.ttf|Reading This
 2|Reading This.ttf
 2|Real Breakerz.ttf
@@ -7184,6 +7895,12 @@
 1|REKLAMA.SHX
 2|Reknar.ttf
 2|Relax.ttf
+3|ReliefSingleLine-Ornament.ttf|Relief SingleLine Ornament
+3|ReliefSingleLineCAD-Regular.ttf|Relief SingleLine CAD
+3|ReliefSingleLineOrnamentOutline-Regular.otf|Relief SingleLine Ornament Outline
+3|ReliefSingleLineOTF-SVG-Regular.otf|Relief SingleLine OTF-SVG Regular
+3|ReliefSingleLineOTF-SVGOrnament-Regular.otf|Relief SingleLine Ornament Regular
+3|ReliefSingleLineOutline-Regular.otf|Relief SingleLine Outline
 2|RELIEFSR.TTF|ReliefSerif
 2|Remember.ttf
 2|Renbion.ttf
@@ -7203,6 +7920,10 @@
 2|REVEL.TTF
 2|Review Deco.ttf
 1|REVIS.SHX
+3|Revit.ttf|Gil
+3|Revit_HEB_DWG.ttf
+3|Revit_HEB_Key.ttf
+3|Revit_HEB_SHX.ttf
 2|Revolution (Swash).ttf|Revolution Swash
 2|Revolution Brush Font.ttf|Revolution
 1|REVUE.SHX
@@ -7286,6 +8007,21 @@
 2|Roboto-Regular.ttf|Roboto
 2|Roboto-Thin.ttf|Roboto Thin
 2|Roboto-ThinItalic.ttf|Roboto Thin
+3|RobotoCondensed-Bold.ttf|Roboto Condensed
+3|RobotoCondensed-BoldItalic.ttf|Roboto Condensed
+3|RobotoCondensed-Italic.ttf|Roboto Condensed
+3|RobotoCondensed-Light.ttf|Roboto Condensed Light
+3|RobotoCondensed-LightItalic.ttf|Roboto Condensed Light
+3|RobotoCondensed-Regular.ttf|Roboto Condensed
+3|RobotoSlab-Black.ttf|Roboto Slab Black
+3|RobotoSlab-Bold.ttf|Roboto Slab
+3|RobotoSlab-ExtraBold.ttf|Roboto Slab ExtraBold
+3|RobotoSlab-ExtraLight.ttf|Roboto Slab ExtraLight
+3|RobotoSlab-Light.ttf|Roboto Slab Light
+3|RobotoSlab-Medium.ttf|Roboto Slab Medium
+3|RobotoSlab-Regular.ttf|Roboto Slab
+3|RobotoSlab-SemiBold.ttf|Roboto Slab SemiBold
+3|RobotoSlab-Thin.ttf|Roboto Slab Thin
 2|ROCC____.TTF|Rockwell Condensed
 2|ROCCB___.TTF|Rockwell Condensed
 2|Rochesten-Brush.ttf|Rochesten Brush
@@ -7323,7 +8059,9 @@
 2|Rollfast-Rounded.ttf|Rollfast Rounded
 1|ROM_____.SHX
 1|ROMAB___.SHX
+3|ROMAB___.TTF|Romantic
 1|ROMAI___.SHX
+3|ROMAI___.TTF|Romantic
 1|ROMAN.SHX
 1|ROMAN2.SHX
 1|ROMAN_SL.SHX
@@ -7333,6 +8071,7 @@
 1|ROMANC8.SHX
 1|ROMANC9.SHX
 1|ROMANC__.SHX
+3|ROMANC__.TTF|RomanC
 2|Romance Fatal Serif 2015.TTF|Romance Fatal Serif Pro
 2|RomanClassic.ttf
 1|romand.shx
@@ -7340,6 +8079,7 @@
 1|ROMAND8.SHX
 1|ROMAND9.SHX
 1|ROMAND__.SHX
+3|ROMAND__.TTF|RomanD
 1|ROMANDD.SHX
 1|ROMANDFR.SHX
 2|Romanesque.ttf
@@ -7352,6 +8092,7 @@
 1|ROMANS8.SHX
 1|ROMANS9.SHX
 1|ROMANS__.SHX
+3|ROMANS__.TTF|RomanS
 1|ROMANSM.SHX
 1|ROMANSN.SHX
 1|ROMANSUNICODE.shx
@@ -7361,7 +8102,9 @@
 1|ROMANT8.SHX
 1|ROMANT9.SHX
 1|ROMANT__.SHX
+3|ROMANT__.TTF|RomanT
 1|ROMANTIC.SHX
+3|ROMANTIC.TTF
 2|Romantique Script.ttf
 2|Romantis.ttf|Romantis Script
 2|Romashka Deco.ttf
@@ -7386,6 +8129,7 @@
 2|RosettaС.ttf
 2|rosewine-webfont.ttf|RoseWine
 2|RoseWine.ttf
+3|RosewoodStd-Regular.otf|Rosewood Std Regular
 2|Rosie-Sans.ttf|Rosie Sans
 2|Rosie-SansRough.ttf|Rosie Sans Rough
 2|Rosie-Script.ttf|Rosie Script
@@ -7443,6 +8187,8 @@
 1|RUSTXT.SHX
 2|RUSTY_H.TTF|RustysHand
 2|Rutberg OldStyle.ttf
+3|RuthlessSketch_Italic.ttf|Ruthless Sketch
+3|RuthlessSketch_Regular.ttf|Ruthless Sketch
 2|Rutin Decor Shaded.ttf
 2|Rutin Decor.ttf
 2|ryder-hand_alt.ttf|ryder hand
@@ -7497,11 +8243,21 @@
 2|San-Marino.ttf
 2|Sandbox Melodrama.ttf
 2|SanRemo.ttf|San Remo
+3|sans-bold-italic.ttf|Roboto
+3|sans-bold.ttf|Roboto
+3|sans-italic.ttf|Roboto
+3|sans-regular.ttf|Roboto
+3|SansForgetica-Regular-VH.otf|Sans Forgetica-VH
+3|SansForgetica-Regular.otf|Sans Forgetica
 1|SANSS___.SHX
+3|SANSS___.TTF|SansSerif
 1|SANSSB__.SHX
+3|SANSSB__.TTF|SansSerif
 1|SANSSBO_.SHX
+3|SANSSBO_.TTF|SansSerif
 2|sansseri.ttf|SansSerif
 1|SANSSO__.SHX
+3|SANSSO__.TTF|SansSerif
 2|Sansterdam Black Deco.ttf
 2|Sansterdam Black.ttf
 2|Sansterdam Script.ttf
@@ -7539,6 +8295,7 @@
 2|SausageJubilee.ttf|Sausage Jubilee
 2|Savira Script.ttf
 2|SAWYER_H.TTF|SawyersHand
+3|sbtxt.shx
 2|Scallion.ttf
 2|Scandia.ttf
 2|Scandilover Script.ttf
@@ -7585,6 +8342,7 @@
 1|SCRIPTC8.SHX
 1|SCRIPTC9.SHX
 1|SCRIPTC_.SHX
+3|SCRIPTC_.TTF|ScriptC
 2|ScriptCalm-Bold.ttf|Script Calm
 2|ScriptCalm-BoldItalic.ttf|Script Calm
 2|ScriptCalm-Cursive.ttf|Script Calm
@@ -7597,7 +8355,10 @@
 1|SCRIPTS8.SHX
 1|SCRIPTS9.SHX
 1|SCRIPTS_.SHX
+3|SCRIPTS_.TTF|ScriptS
+3|SCRPCOMP.SHX
 1|SCRPSIMP.SHX
+3|scsw.shx
 2|SecondChance.ttf
 2|segoepr.ttf|Segoe Print
 2|segoeprb.ttf|Segoe Print
@@ -7607,8 +8368,16 @@
 2|segoeuib.ttf|Segoe UI
 2|segoeuii.ttf|Segoe UI
 2|segoeuil.ttf|Segoe UI Light
+3|segoeuisl.ttf|Segoe UI Semilight
 2|segoeuiz.ttf|Segoe UI
+3|seguibl.ttf|Segoe UI Black
+3|seguibli.ttf|Segoe UI Black
+3|seguiemj.ttf|Segoe UI Emoji
+3|seguihis.ttf|Segoe UI Historic
+3|seguili.ttf|Segoe UI Light
 2|seguisb.ttf|Segoe UI Semibold
+3|seguisbi.ttf|Segoe UI Semibold
+3|seguisli.ttf|Segoe UI Semilight
 2|seguisym.ttf|Segoe UI Symbol
 2|Seilla Script.ttf
 2|Sekula.ttf
@@ -7633,6 +8402,10 @@
 2|Serdolik Modern.ttf
 2|Serenada Deco.ttf
 2|SERGE_H.TTF|SergesHand
+3|serif-bold-italic.ttf|Bitter
+3|serif-bold.ttf|Bitter
+3|serif-italic.ttf|Bitter
+3|serif-regular.ttf|Bitter
 2|Serp And Molot.ttf
 2|serpensl.ttf|SerpentineSans-Light
 2|serpentb.ttf|Serpentine
@@ -7677,6 +8450,7 @@
 2|SHAPES1.TTF
 2|SHAPES2.TTF
 2|Shavia Script.ttf
+3|shc.shx
 2|Sheena.ttf
 2|SHEER_E.TTF|SheerElegance
 2|Shella Hera Script.ttf|Shellahera Script
@@ -7701,6 +8475,7 @@
 2|Shrewdy.ttf
 2|shruti.ttf
 2|shrutib.ttf|Shruti
+3|shsw.shx
 2|Sia1000FormsOfFearV1 (TrueType).ttf|Sia 1000 Forms Of Fear V1
 2|Sia1000FormsOfFearV2 (TrueType).ttf|Sia 1000 Forms Of Fear V2
 2|Sic.ttf|Ringfinger
@@ -7735,12 +8510,19 @@
 2|Simple Tech Regular.ttf
 2|Simplecaps.ttf
 1|simplex.shx
+3|simplex2.shx
 1|SIMPLEX8.SHX
 1|SIMPLEX9.SHX
 1|SIMPLEX_.SHX
+3|SIMPLEX_.TTF|Simplex
 1|SIMPLEXA.SHX
+3|SIMPLX2.SHX
 2|simpo.ttf|Simplified Arabic
+3|simsun.ttf
+3|simsunb.ttf|SimSun-ExtB
 2|sinead.ttf
+3|Single-line FangSongbig.shx
+3|Single-line KaiTibig.shx
 1|SINGLE.SHX
 2|Sirius Cursiv.ttf
 2|Sirius.ttf
@@ -7749,6 +8531,7 @@
 2|Sitimerry Script.ttf
 1|Sivan.shx
 1|Sivan_m.shx
+3|Sj.shx
 2|SKATERDUDES.ttf
 2|Skinck__.ttf|SkinnyCapKick
 2|Skinny Navigator.ttf|SkinnyNavigator
@@ -7772,6 +8555,7 @@
 2|Sleeplesson Plus.ttf
 2|Sleeplesson Update V.1.ttf|Sleeplesson Font V.1
 2|Sleeplesson.ttf|Sleeplesson Font
+3|SLhztxt.shx
 2|Slim.ttf
 2|SLINCOLL.TTF|SVNlincoln
 2|SLINCOLU.TTF|SVNlincoln H
@@ -7867,6 +8651,18 @@
 1|SOU-T.SHX
 1|SOU.SHX
 2|Soul Puddle.ttf
+3|SourceSansPro-Black.ttf|Source Sans Pro Black
+3|SourceSansPro-BlackItalic.ttf|Source Sans Pro Black
+3|SourceSansPro-Bold.ttf|Source Sans Pro
+3|SourceSansPro-BoldItalic.ttf|Source Sans Pro
+3|SourceSansPro-ExtraLight.ttf|Source Sans Pro ExtraLight
+3|SourceSansPro-ExtraLightItalic.ttf|Source Sans Pro ExtraLight
+3|SourceSansPro-Italic.ttf|Source Sans Pro
+3|SourceSansPro-Light.ttf|Source Sans Pro Light
+3|SourceSansPro-LightItalic.ttf|Source Sans Pro Light
+3|SourceSansPro-Regular.ttf|Source Sans Pro
+3|SourceSansPro-SemiBold.ttf|Source Sans Pro SemiBold
+3|SourceSansPro-SemiBoldItalic.ttf|Source Sans Pro SemiBold
 2|Souses-Black.ttf|Souses Black
 2|Souses-BlackItalic.ttf|Souses Black Italic
 2|Souses-Bold.ttf|Souses Bold
@@ -7908,6 +8704,7 @@
 2|spssms__.ttf|SPSS Marker Set
 2|Square Deco Stroke.ttf
 2|Square Deco.ttf
+3|SQUARE.SHX
 2|squaredance00.ttf
 2|squaredance01.ttf
 2|squaredance03.ttf
@@ -7940,6 +8737,7 @@
 1|ST.SHX
 1|ST2.SHX
 1|ST64F.SHX
+3|st64s.shx
 2|STAC222N.TTF|Staccato222 BT
 2|Stacc222.ttf|Staccato222 BT
 2|staccato.ttf
@@ -7978,7 +8776,10 @@
 2|StarshipShadowInlineGrunge.ttf|Starship Shadow Inline Grunge
 2|starstrp.ttf|StarsStripes
 2|staticc.ttf|Static Cling
+3|Stdb1.shx
+3|Stdb2.shx
 2|Steady.ttf
+3|stedia.shx
 1|STEELIST.SHX
 2|Stellanova.ttf
 1|STENCIL.SHX
@@ -7989,6 +8790,7 @@
 2|StenciliqoExtruded4F-Italic.ttf
 2|StenciliqoExtruded4F.ttf
 1|STENCILS.SHX
+3|StencilStd.otf|Stencil Std
 1|STENEQ.SHX
 2|STENSSE.TTF|StencilSansExtrabold
 2|STENSSEI.TTF|StencilSansExtrabold
@@ -8033,6 +8835,7 @@
 2|Stylistics.ttf
 2|StylisticsSans.ttf|Stylistics Sans
 1|STYLU.SHX
+3|STYLU.TTF|Stylus BT
 2|Submarine-Beach.ttf|Submarine Beach
 2|subway.ttf
 2|suckgolf.ttf|I suck at golf
@@ -8054,8 +8857,10 @@
 2|Sungent.ttf
 2|SunsetScript.ttf|Sunset Script
 1|SUPEF___.SHX
+3|SUPEF___.TTF|SuperFrench
 2|SUPER.TTF|Super Ultra 911
 2|SuperNormal.ttf|Super Normal
+3|superos.shx
 2|Surrey.ttf
 2|survi__.ttf|Survivant
 2|SUSAN_H.TTF|SusansHand
@@ -8179,28 +8984,51 @@
 2|Sweety Donut.ttf
 2|Sweety Regular.ttf|Sweety
 1|SWISS.SHX
+3|SWISS.TTF|Swis721 BT
 1|SWISSB.SHX
+3|SWISSB.TTF|Swis721 BT
 1|SWISSBI.SHX
+3|SWISSBI.TTF|Swis721 BT
 1|SWISSBO.SHX
+3|SWISSBO.TTF|Swis721 BdOul BT
 1|SWISSC.SHX
+3|SWISSC.TTF|Swis721 Cn BT
 1|SWISSCB.SHX
+3|SWISSCB.TTF|Swis721 Cn BT
 1|SWISSCBI.SHX
+3|SWISSCBI.TTF|Swis721 Cn BT
 1|SWISSCBO.SHX
+3|SWISSCBO.TTF|Swis721 BdCnOul BT
 1|SWISSCI.SHX
+3|SWISSCI.TTF|Swis721 Cn BT
 1|SWISSCK.SHX
+3|SWISSCK.TTF|Swis721 BlkCn BT
 1|SWISSCKI.SHX
+3|SWISSCKI.TTF|Swis721 BlkCn BT
 1|SWISSCL.SHX
+3|SWISSCL.TTF|Swis721 LtCn BT
 1|SWISSCLI.SHX
+3|SWISSCLI.TTF|Swis721 LtCn BT
 1|SWISSE.SHX
+3|SWISSE.TTF|Swis721 Ex BT
 1|SWISSEB.SHX
+3|SWISSEB.TTF|Swis721 Ex BT
 1|SWISSEK.SHX
+3|SWISSEK.TTF|Swis721 BlkEx BT
 1|SWISSEL.SHX
+3|SWISSEL.TTF|Swis721 LtEx BT
 1|SWISSI.SHX
+3|SWISSI.TTF|Swis721 BT
 1|SWISSK.SHX
+3|SWISSK.TTF|Swis721 Blk BT
 1|SWISSKI.SHX
+3|SWISSKI.TTF|Swis721 Blk BT
 1|SWISSKO.SHX
+3|SWISSKO.TTF|Swis721 BlkOul BT
 1|SWISSL.SHX
+3|SWISSL.TTF|Swis721 Lt BT
 1|SWISSLI.SHX
+3|SWISSLI.TTF|Swis721 Lt BT
 2|switzecb.ttf|SwitzerlandCondensed
 2|switzerb.ttf|Switzerland
 2|switzerc.ttf|SwitzerlandCondensed
@@ -8209,6 +9037,7 @@
 2|Syaqilla Handmade.ttf
 1|syastro.shx
 1|SYASTRO_.SHX
+3|SYASTRO_.TTF|Syastro
 2|SYDNEY20.TTF|Sydney 2000
 2|Syelma Swash.ttf|syelma swashes
 2|Syelma.ttf
@@ -8221,14 +9050,18 @@
 2|Sylvester Deco Two.ttf
 1|symap.shx
 1|SYMAP___.SHX
+3|SYMAP___.TTF|Symap
 1|symath.shx
 1|SYMATH__.SHX
+3|SYMATH__.TTF|Symath
 1|SYMB.SHX
 1|SYMB_FAST.shx
 2|SYMBOL.TTF
+3|symbolx.shx
 2|SYMBPROP.TTF|SymbolProp BT
 1|symeteo.shx
 1|SYMETEO_.SHX
+3|SYMETEO_.TTF|Symeteo
 2|Symphony Alternate.ttf
 2|Symphony Shadow.ttf
 2|Symphony.ttf
@@ -8236,6 +9069,7 @@
 1|SYMS.SHX
 1|symusic.shx
 1|SYMUSIC_.SHX
+3|SYMUSIC_.TTF|Symusic
 1|SYSMENU.SHX
 1|SYSMENU1.SHX
 2|Tableau Frame Modern.ttf
@@ -8282,8 +9116,11 @@
 1|TE______.SHX
 1|TEB_____.SHX
 1|TECHB___.SHX
+3|TECHB___.TTF|TechnicBold
 1|TECHL___.SHX
+3|TECHL___.TTF|TechnicLite
 1|TECHNIC_.SHX
+3|TECHNIC_.TTF|Technic
 1|TECHNO.SHX
 2|TECHNOLO.TTF|Technology
 2|Tecnica Stencil 1 Bd Alt.ttf
@@ -8303,6 +9140,10 @@
 1|TEK-T.SHX
 1|TEK.SHX
 2|tekton.ttf
+3|TektonPro-Bold.otf|Tekton Pro
+3|TektonPro-BoldCond.otf|Tekton Pro Cond
+3|TektonPro-BoldExt.otf|Tekton Pro Ext
+3|TektonPro-BoldObl.otf|Tekton Pro
 1|TEL_____.SHX
 2|Telegraph.ttf
 2|Telena Brush.ttf
@@ -8318,6 +9159,7 @@
 1|TEXTBOOK.SHX
 2|textillia.ttf|textilia
 2|TH___.TTF|ThaHuong 1.1
+3|THAI.SHX
 2|Thalia Modern.ttf
 2|THANHB.TTF|Thanhoa
 2|THANHBI.TTF|Thanhoa
@@ -8378,7 +9220,9 @@
 2|TheGrimm.ttf|The Grimm Med
 2|thegurufont.ttf|The Guru Font
 2|TheHarmony.ttf
+3|theitc.shx
 2|themistie-webfont.ttf|The Mistie
+3|thenor.shx
 2|Theodora Modern.ttf
 2|Theophilus.ttf
 2|Therevel-Black.ttf|Therevel Black
@@ -8468,6 +9312,8 @@
 2|Tirtayani.ttf
 2|Titania Modern.ttf
 2|Titanic.ttf
+3|Tjhz.shx
+3|Tjhzd.shx
 2|Tmcongdo.ttf|.TMC-Ong Do
 1|TMS.SHX
 2|Tobi Black.ttf|Tobi-Black
@@ -8502,8 +9348,11 @@
 1|TR.SHX
 2|TRACKS.TTF
 2|tradbdo.ttf|Traditional Arabic
+3|tradchbig.shx
 2|trado.ttf|Traditional Arabic
 2|TRAINS.TTF
+3|TrajanPro-Bold.otf|Trajan Pro
+3|TrajanPro-Regular.otf|Trajan Pro
 2|Traktir-Modern.ttf
 2|Tramonta TL.TTF
 2|TRANSPOR.TTF|Transportation
@@ -8553,9 +9402,12 @@
 2|True Blue (With Extra Caracteres) [TrueType].ttf|true blue
 2|Truelike.ttf
 2|Trump Bold.ttf
+3|truongsa_regular.TTF|VPS Truong Sa Light Hoa
 1|Tssdchn.shx
 1|Tssdeng.shx
+3|Tssdeng1.shx
 1|Tssdeng2.shx
+3|Tssdeng21.shx
 2|TT Backwards Sans-Black.ttf|TT Backwards Sans Black Cond
 2|TT Backwards Sans-Bold.ttf|TT Backwards Sans Bold Cond
 2|TT Backwards Sans-Light.ttf|TT Backwards Sans Light Cond
@@ -8586,6 +9438,8 @@
 2|TT Teds Regular.ttf|TT Teds
 2|TT Teds Thin Italic.ttf|TT Teds Hairline
 2|TT Teds Thin.ttf|TT Teds Hairline
+3|TT0138M_.TTF|Futura Lt BT
+3|TT0140M_.TTF|Futura Bk BT
 2|TT_FRANC.TTF|Francais
 2|TTBluescreens-Black.ttf
 2|TTBluescreens-BlackItalic.ttf
@@ -8813,10 +9667,16 @@
 2|Twetter.ttf
 2|TwinOaks-Regular.ttf|Twin Oaks
 2|Two-Canyon.ttf|two canyon
+3|txt-y.shx
 1|txt.shx
+3|txt02.shx
+3|txt1.shx
+3|Txt1b.shx
+3|txt20.shx
 1|TXT8.SHX
 1|TXT9.SHX
 1|TXT_____.SHX
+3|TXT_____.TTF|Txt
 1|TXTR14.SHX
 1|TXTSTRN.SHX
 2|Tycho-Hairline.ttf|Tycho
@@ -8937,6 +9797,7 @@
 2|uberlaei.ttf|Uberhölme Lazar ExpItalic
 2|uberlai.ttf|Uberhölme Lazar Italic
 2|ubero.ttf|Uberhölme Outline
+3|Ubuntu-Regular.ttf|Ubuntu
 1|UGLYR.SHX
 2|UH___.TTF|UHoài 1.1
 2|UHH__.TTF|UHoàiH 1.1
@@ -8945,6 +9806,7 @@
 1|UKR.SHX
 2|ULTRA9.TTF|Ultra 911
 1|UMATH.SHX
+3|UMATH.TTF|UniversalMath1 BT
 1|UMB-O.SHX
 1|UMB-T.SHX
 1|UMB.SHX
@@ -9526,15 +10388,19 @@
 1|VAG.SHX
 2|VAGB.TTF|VnAvantGarde
 2|VAGB2.TTF|VnAvantGarde2
+3|VAGB____.SHX
 2|VAGH.TTF|VnAvantGarde
 2|VAGH2.TTF|VnAvantGarde2
+3|VAGH____.SHX
 2|VAGI.TTF|VnAvantGarde
 2|VAGI2.TTF|VnAvantGarde2
+3|VAGI____.SHX
 2|VAGOL.TTF|VnAGOutline
 2|VAGOL2.TTF|VnAGOutline2
 2|VAGRB.TTF|VNI-Vari
 2|VAGW.TTF|VnAvantGarde
 2|VAGW2.TTF|VnAvantGarde2
+3|VAGW____.SHX
 2|Valencia script One.ttf
 2|Valencia script Three.ttf
 2|Valencia script Two.ttf
@@ -9546,6 +10412,7 @@
 2|Valledofas second.ttf
 2|Valledofas.ttf
 2|VALLERG0.TTF|VNI-Allegie
+3|VALLERGO.TTF|VNI-Allegie
 2|Vallyns.ttf
 2|VALMI.TTF|VNI-Almi
 2|VALTONO.TTF|VNI-Altono
@@ -9580,6 +10447,7 @@
 2|VAPTIMB.TTF|VNI-Aptima
 2|VAPTIMB0.TTF|VNI-Aptima
 2|VAPTIMB2.TTF|VNI-Aptima
+3|VAPTIMBI.TTF|VNI-Aptima
 2|VAPTIMI.TTF|VNI-Aptima
 2|VAPTIMN.TTF|VNI-Aptima
 2|vaptimn0.TTF|VNI-Aptima
@@ -9600,8 +10468,10 @@
 2|VARLR2.TTF|VnArialRoundedBold2
 2|VARR.TTF|VnArial
 2|VARR2.TTF|VnArial
+3|VARR____.SHX
 2|VART.TTF|VnAriston
 2|VART2.TTF|VnAriston2
+3|VAUCHON.SHX
 2|VAUCHON.TTF|VNI-Auchon
 2|VAUCHON0.TTF|VNI-Auchon
 2|VAVK.TTF|VnAachen2
@@ -9613,6 +10483,15 @@
 2|VAVON.TTF|VNI-Avo
 2|VAWCHON.TTF|VNI-Awchon
 2|VAWCHON0.TTF|VNI-Awchon
+3|Vazirmatn-Black.ttf|Vazirmatn Black
+3|Vazirmatn-Bold.ttf|Vazirmatn
+3|Vazirmatn-ExtraBold.ttf|Vazirmatn ExtraBold
+3|Vazirmatn-ExtraLight.ttf|Vazirmatn ExtraLight
+3|Vazirmatn-Light.ttf|Vazirmatn Light
+3|Vazirmatn-Medium.ttf|Vazirmatn Medium
+3|Vazirmatn-Regular.ttf|Vazirmatn
+3|Vazirmatn-SemiBold.ttf|Vazirmatn SemiBold
+3|Vazirmatn-Thin.ttf|Vazirmatn Thin
 2|VAZT.TTF|VnAztek
 2|VAZT2.TTF|VnAztek2
 2|VAZTEK.TTF|VNI-Aztek
@@ -9662,11 +10541,13 @@
 2|VBODON.TTF|VNI-Bodon
 2|VBODONB.TTF|VNI-Bodon
 2|VBODONB2.TTF|VNI-Bodon
+3|VBODONBI.TTF|VNI-Bodon
 2|VBODONI0.TTF|VNI-Bodon
 2|VBODONP.TTF|VNI-Bodon-Poster
 2|VBOOKMB.TTF|VNI-Book
 2|VBOOKMB0.TTF|VNI-Book
 2|VBOOKMB2.TTF|VNI-Book
+3|VBOOKMBI.TTF|VNI-Book
 2|VBOOKMI.TTF|VNI-Book
 2|VBOOKMN.TTF|VNI-Book
 2|VBP.TTF|VnBlippo
@@ -9688,6 +10569,7 @@
 2|VBRK.TTF|VnBrisk
 2|VBRK2.TTF|VnBrisk2
 2|VBROADW.TTF|VNI-Broad
+3|VBRUSH.SHX
 2|VBRUSH.TTF|VNI-Brush
 2|VBRUSH_0.TTF|VNI-Brush
 2|VBRUSHTB.TTF|VNbrushType
@@ -9726,6 +10608,7 @@
 2|VCENTBI0.TTF|VNI-Centur
 2|VCENTI.TTF|VNI-Centur
 2|VCENTI_0.TTF|VNI-Centur
+3|VCENTN.SHX
 2|VCENTN.TTF|VNI-Centur
 2|VCENTN_0.TTF|VNI-Centur
 2|VCG.TTF|VnClearfaceGothic
@@ -9746,6 +10629,7 @@
 2|VCOL.TTF|VnColonna
 2|VCOL2.TTF|VnColonna
 2|VCOMMER0.TTF|VNI-Commerce
+3|VCOMMERC.TTF|VNI-Commerce
 2|VCOMPACB.TTF|VNcompact
 2|VCOMPACI.TTF|VNcompact
 2|VCOMPACN.TTF|VNcompact
@@ -9759,6 +10643,7 @@
 2|VCOR.TTF|VnCenturionOld
 2|VCOR2.TTF|VnCenturionOld2
 2|VCORONE0.TTF|VNI-Coronet
+3|VCOURI.SHX
 2|VCOURI.TTF|VNI-Couri
 2|VCOURI_0.TTF|VNI-Couri
 2|VCOURIB.TTF|VNI-Couri
@@ -9809,6 +10694,9 @@
 2|vektoria.ttf
 2|VEL.TTF|VnCastellar
 2|VEL2.TTF|VnCastellar2
+3|VELCONBM.SHX
+3|VELCONIM.SHX
+3|VELCONLL.SHX
 2|VELEPHAI.TTF|VNelephant
 2|VELEPHAN.TTF|VNelephant
 2|Venecia.ttf
@@ -9846,6 +10734,7 @@
 2|VERDANAZ.TTF|Verdana
 2|VERH.TTF|VnErieBlackBold
 2|VERH2.TTF|VnErieBlack2Bold
+3|VERH____.SHX
 2|VERI.TTF|VnErie
 2|VERI2.TTF|VnErie2
 2|VERIEB.TTF|VNerie
@@ -9859,6 +10748,7 @@
 2|VeryBerryPro-Regular.ttf
 2|VEUR.TTF|VnEuromode
 2|VEUR2.TTF
+3|VEX.SHX
 2|VEX.TTF|VnExotic
 2|VEX2.TTF|VnExotic2
 2|VEXI.TTF|VnExotic
@@ -9999,6 +10889,7 @@
 2|VGALLERA.TTF|VNI-Gallera
 2|VGARAMB.TTF|VNI-Garam
 2|VGARAMB2.TTF|VNI-Garam
+3|VGARAMBI.TTF|VNI-Garam
 2|VGARAMI.TTF|VNI-Garam
 2|VGARAMN.TTF|VNI-Garam
 2|VGD.TTF|VnGoudy
@@ -10042,6 +10933,7 @@
 1|VHARABIA.SHX
 2|VHARABIA.ttf|TCVN-VnArabiaH
 2|VHARCH_.TTF|VNArchitechH
+3|VHARI.SHX
 1|VHARIABI.SHX
 2|VHARIABI.ttf|TCVN-VnArialH
 1|VHARIAL.SHX
@@ -10276,6 +11168,10 @@
 2|Vienna Modern Poster.ttf
 2|Vienna Poster Deco.ttf
 2|Vienna Poster.ttf
+3|VIET1.SHX
+3|VIET2.SHX
+3|VIET3.SHX
+3|VIETNAM.SHX
 2|VIETSEA.TTF|Vietsea Sample Font
 2|Vigoy.ttf
 2|vijaya.ttf
@@ -10291,6 +11187,7 @@
 2|Vincent.ttf
 2|VINERITC.TTF|Viner Hand ITC
 1|VINET.SHX
+3|VINET.TTF|Vineta BT
 2|VINHAN.TTF
 2|VINHAN_0.TTF|Vinhan
 2|Vinpet.ttf
@@ -10299,6 +11196,8 @@
 2|Vintagos Vain Serif.ttf|VINTAGEOS VAIN SERIF
 2|Violette.ttf
 2|VISCII.TTF|VISCII Sample Font
+3|visiohg.shx
+3|visiojp.shx
 1|VITALIC.SHX
 2|Vitulia.ttf
 2|viva.ttf
@@ -10382,6 +11281,8 @@
 2|VMUR2.TTF|VnMurray2
 2|VMURRAY0.TTF|VNI-Murray
 2|VMURRAY2.TTF|VNI-Murray
+3|VMURRAYB.TTF|VNI-Murray
+3|VMURRAYN.TTF|VNI-Murray
 2|VMYS.TTF|VnMystical
 2|VMYS2.TTF|VnMystical2
 2|VMYSTI.TTF|VNI-Mysti
@@ -11143,6 +12044,7 @@
 2|voguersansbolditalic.ttf|voguer-sans-bold-italic
 2|voguersansitalic.ttf|voguer-sans-italic
 2|voguersansregular.ttf|voguer-sans-regular
+3|Vollda-Bold.otf|Vollda
 2|Volstong.ttf
 2|Vongdohl.ttf|VNI-OngDoHL
 2|VONY.TTF|VnOnyx
@@ -11386,6 +12288,7 @@
 2|VTFI2.TTF|VnTiffany2
 2|VTIB.TTF|VnTimes
 2|VTIB2.TTF|VnTimes2
+3|VTIB____.SHX
 2|VTIFH.TTF|VnTiffanyHeavy
 2|VTIFH2.TTF|VnTiffanyHeavy2
 2|VTIH.TTF|VnTimes
@@ -11579,6 +12482,7 @@
 2|Witold-Light.ttf|Witold Light
 2|Witold.ttf|Witold Med
 2|witzworxregular.ttf|Witzworx
+3|wlc-c.shx
 2|WNTDPSTR.TTF|WantedPoster
 2|Wolf in the City Light.ttf
 2|Wolf in the City.ttf
@@ -11595,6 +12499,44 @@
 2|Worcestershire_Sauce-Regular.ttf|Worcestershire_Sauce
 2|Worcestershire_Sauce_Press-Regular.ttf|Worcestershire_Sauce_Press
 1|WORKING.shx
+3|WorkSans-Black.otf|Work Sans Black
+3|WorkSans-Black.ttf|Work Sans Black
+3|WorkSans-BlackItalic.otf|Work Sans Black
+3|WorkSans-BlackItalic.ttf|Work Sans Black
+3|WorkSans-Bold.otf|Work Sans
+3|WorkSans-Bold.ttf|Work Sans
+3|WorkSans-BoldItalic.otf|Work Sans
+3|WorkSans-BoldItalic.ttf|Work Sans
+3|WorkSans-ExtraBold.otf|Work Sans ExtraBold
+3|WorkSans-ExtraBold.ttf|Work Sans ExtraBold
+3|WorkSans-ExtraBoldItalic.otf|Work Sans ExtraBold
+3|WorkSans-ExtraBoldItalic.ttf|Work Sans ExtraBold
+3|WorkSans-ExtraLight.otf|Work Sans ExtraLight
+3|WorkSans-ExtraLight.ttf|Work Sans ExtraLight
+3|WorkSans-ExtraLightItalic.otf|Work Sans ExtraLight
+3|WorkSans-ExtraLightItalic.ttf|Work Sans ExtraLight
+3|WorkSans-Italic.otf|Work Sans
+3|WorkSans-Italic.ttf|Work Sans
+3|WorkSans-Italic[wght].ttf|Work Sans
+3|WorkSans-Light.otf|Work Sans Light
+3|WorkSans-Light.ttf|Work Sans Light
+3|WorkSans-LightItalic.otf|Work Sans Light
+3|WorkSans-LightItalic.ttf|Work Sans Light
+3|WorkSans-Medium.otf|Work Sans Medium
+3|WorkSans-Medium.ttf|Work Sans Medium
+3|WorkSans-MediumItalic.otf|Work Sans Medium
+3|WorkSans-MediumItalic.ttf|Work Sans Medium
+3|WorkSans-Regular.otf|Work Sans
+3|WorkSans-Regular.ttf|Work Sans
+3|WorkSans-SemiBold.otf|Work Sans SemiBold
+3|WorkSans-SemiBold.ttf|Work Sans SemiBold
+3|WorkSans-SemiBoldItalic.otf|Work Sans SemiBold
+3|WorkSans-SemiBoldItalic.ttf|Work Sans SemiBold
+3|WorkSans-Thin.otf|Work Sans Thin
+3|WorkSans-Thin.ttf|Work Sans Thin
+3|WorkSans-ThinItalic.otf|Work Sans Thin
+3|WorkSans-ThinItalic.ttf|Work Sans Thin
+3|WorkSans[wght].ttf|Work Sans
 2|Worthy.ttf
 2|Wowangle Brush.ttf
 2|Wowangle Ornament.ttf
@@ -11621,6 +12563,7 @@
 1|X-HAND2H.SHX
 1|X-HAND3F.SHX
 1|X-HAND3H.SHX
+3|X-HELV1A.SHX
 1|X-HELV1F.SHX
 1|X-HELV2A.SHX
 1|X-HELV2F.SHX
@@ -11638,6 +12581,7 @@
 1|X-HLVB3F.SHX
 1|X-HLVB3O.SHX
 1|X-HLVB3S.SHX
+3|X-HLVL1D.SHX
 1|X-HLVL1F.SHX
 1|X-HLVL1O.SHX
 1|X-HLVL1S.shx
@@ -11649,6 +12593,7 @@
 1|X-HLVL3F.SHX
 1|X-HLVL3O.SHX
 1|X-HLVL3S.SHX
+3|X-HLVM1D.SHX
 1|X-HLVM1F.SHX
 1|X-HLVM1O.SHX
 1|X-HLVM1S.SHX
@@ -11666,6 +12611,7 @@
 1|X-LROY2F.SHX
 1|X-LROY3A.SHX
 1|X-LROY3F.SHX
+3|X-OPTA1D.SHX
 1|X-OPTA1O.SHX
 1|X-OPTA1S.shx
 1|X-OPTA2D.SHX
@@ -11677,6 +12623,7 @@
 1|X-STYL1D.SHX
 1|X-STYL1O.SHX
 1|X-STYL1S.SHX
+3|X-TIMB1S.SHX
 1|x-timr1d.shx
 1|X-TIMR1O.SHX
 1|X-TIMR1S.SHX
@@ -11694,6 +12641,7 @@
 1|XENIA.SHX
 2|xenowort.ttf
 1|XOPTA1.SHX
+3|xuong_regular.otf|Xuong
 2|XXIICentarBlack.ttf
 2|XXIICentarBlackCnd.ttf
 2|XXIICentarBlackCndIt.ttf
@@ -11755,6 +12703,8 @@
 2|Yellowlime-Regular.ttf|Yellow lime
 2|YellowlimeDisplay-Regular.ttf|Yellow lime Display
 2|yikes.ttf|Yikes!
+3|yjkchn.shx
+3|yjkeng.shx
 2|YOLANDA.ttf
 2|YolandaС.ttf
 2|Youngblood.ttf|Yuongblood-designed
@@ -11888,6 +12838,16 @@
 2|Zhafira Standard.ttf
 2|Zhafira.ttf
 1|ZHKH.SHX
+3|ZillaSlab-Bold.ttf|Zilla Slab
+3|ZillaSlab-BoldItalic.ttf|Zilla Slab
+3|ZillaSlab-Italic.ttf|Zilla Slab
+3|ZillaSlab-Light.ttf|Zilla Slab Light
+3|ZillaSlab-LightItalic.ttf|Zilla Slab Light
+3|ZillaSlab-Medium.ttf|Zilla Slab Medium
+3|ZillaSlab-MediumItalic.ttf|Zilla Slab Medium
+3|ZillaSlab-Regular.ttf|Zilla Slab
+3|ZillaSlab-SemiBold.ttf|Zilla Slab SemiBold
+3|ZillaSlab-SemiBoldItalic.ttf|Zilla Slab SemiBold
 2|zilvia extras glyph.ttf
 2|Zilvia Script.ttf
 2|ZIMAT REGULER.ttf
@@ -11895,6 +12855,8 @@
 2|zinon-webfont.ttf|Zinon
 2|ZITGRAFF.TTF|Zit Graffiti
 2|zitz.ttf
+3|zjdz-s.shx
+3|zjdz.shx
 2|zodiastic.ttf
 2|zoe-regular-webfont.ttf|Zoe
 2|zoe-strong-webfont.ttf|Zoe
@@ -11912,3 +12874,8 @@
 2|Сomediant script.ttf
 1|шрифт Д-431.shx
 1|шрифт.shx
+3|宋体big.shx
+3|宋体TTfbig.shx
+3|寒鹰中文.shx
+3|楷体TTFbig.shx
+3|正体西文.shx
