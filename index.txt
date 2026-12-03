@@ -1,4 +1,6 @@
 2|.VhtimeH.ttf|.VnTimeH
+2|.VnAvantH.ttf
+2|.VnHelvetInsH.ttf
 2|.VnTimeH.ttf
 1|01_Januar.ttf|Januar
 1|02_FebruaryLove.ttf|February Love
@@ -10043,10 +10045,12 @@
 2|VHARIS__.TTF|VNAristoteH
 2|VHARNGTN.TTF|VNharrington
 1|VHAVAN.SHX
+2|Vhavan.ttf|.VnAvantH
 2|VHAVAN_.TTF|VNAvantH
 2|VHAVAN_0.TTF|VNAvantH
 2|VHAVAN_I.TTF|VNAvantH
 1|VHAVANB.SHX
+2|Vhavanb.ttf|.VnAvantH
 2|VHAVANB_.TTF|VNAvantH
 1|VHAVANBI.SHX
 2|Vhavanbi.ttf|.VnAvantH
