@@ -1,4 +1,8 @@
 2|.VhtimeH.ttf|.VnTimeH
+2|.VnArial Narrow.ttf
+2|.VnArial NarrowH.ttf
+2|.VnArial.ttf
+2|.VnArialH.ttf
 2|.VnAvantH.ttf
 2|.VnHelvetInsH.ttf
 2|.VnTimeH.ttf
@@ -10388,7 +10392,9 @@
 2|VNARIAL.TTF|.VnArial
 1|VNARIAL2.SHX
 1|VNARIALB.SHX
+2|VNARIALB.TTF|.VnArial
 1|VNARIALI.SHX
+2|Vnariali.ttf|.VnArial
 1|VNARIALN.SHX
 1|VNARIANB.SHX
 1|VNARIANI.SHX
